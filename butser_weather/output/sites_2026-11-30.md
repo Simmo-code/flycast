@@ -1,4 +1,4 @@
-# South of England flying-site recommendation — 2026-11-30T18:33:22.288623+00:00
+# South of England flying-site recommendation — 2026-11-30T20:07:52.589787+00:00
 
 > Planning aid only. Cloud base and thermal strength are estimates, not measured values. Check current club status, official site guide, NOTAMs, local observations and your own limits before travelling or launching.
 
@@ -38,7 +38,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (206°)** at **26.6 km/h**, gusting **50.0 km/h**
 - Estimated cloud base: **287 m / 942 ft AGL**; **547 m / 1795 ft ASL**
-- Boundary-layer top: **1190 m / 3904 ft AGL**; **1450 m / 4757 ft ASL**
+- Boundary-layer top: **1170 m / 3839 ft AGL**; **1430 m / 4692 ft ASL**
 - Usable thermal depth above launch: **287 m / 942 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **30 W/m²**; CAPE: **20 J/kg**; low cloud: **88%**; rain: **0.0 mm**
 - Reason: Forecast gusts reach 50 km/h; Low cloud is 88%
@@ -46,7 +46,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (196°)** at **26.6 km/h**, gusting **50.4 km/h**
 - Estimated cloud base: **113 m / 371 ft AGL**; **373 m / 1224 ft ASL**
-- Boundary-layer top: **1000 m / 3281 ft AGL**; **1260 m / 4134 ft ASL**
+- Boundary-layer top: **1045 m / 3428 ft AGL**; **1305 m / 4281 ft ASL**
 - Usable thermal depth above launch: **113 m / 371 ft**; thermals likely to reach launch: **no**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **95%**; rain: **0.8 mm**
 - Reason: Forecast gusts reach 50 km/h; Low cloud is 95%; Forecast mixing depth is unlikely to produce useful thermals above launch
@@ -67,7 +67,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (206°)** at **26.6 km/h**, gusting **48.6 km/h**
 - Estimated cloud base: **325 m / 1066 ft AGL**; **617 m / 2024 ft ASL**
-- Boundary-layer top: **1200 m / 3937 ft AGL**; **1492 m / 4895 ft ASL**
+- Boundary-layer top: **1195 m / 3921 ft AGL**; **1487 m / 4879 ft ASL**
 - Usable thermal depth above launch: **325 m / 1066 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **57 W/m²**; CAPE: **20 J/kg**; low cloud: **68%**; rain: **0.0 mm**
 - Reason: Wind is 26° outside the configured site sector; Forecast gusts reach 49 km/h
@@ -75,7 +75,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (194°)** at **27.4 km/h**, gusting **50.0 km/h**
 - Estimated cloud base: **175 m / 574 ft AGL**; **467 m / 1532 ft ASL**
-- Boundary-layer top: **1000 m / 3281 ft AGL**; **1292 m / 4239 ft ASL**
+- Boundary-layer top: **1055 m / 3461 ft AGL**; **1347 m / 4419 ft ASL**
 - Usable thermal depth above launch: **175 m / 574 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **70%**; rain: **0.9 mm**
 - Reason: Forecast gusts reach 50 km/h
@@ -96,7 +96,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (204°)** at **30.6 km/h**, gusting **55.1 km/h**
 - Estimated cloud base: **237 m / 778 ft AGL**; **522 m / 1713 ft ASL**
-- Boundary-layer top: **1190 m / 3904 ft AGL**; **1475 m / 4839 ft ASL**
+- Boundary-layer top: **1170 m / 3839 ft AGL**; **1455 m / 4774 ft ASL**
 - Usable thermal depth above launch: **237 m / 778 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **32 W/m²**; CAPE: **20 J/kg**; low cloud: **84%**; rain: **0.0 mm**
 - Reason: Forecast gusts reach 55 km/h; Low cloud is 84%
@@ -104,7 +104,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (194°)** at **31.7 km/h**, gusting **57.2 km/h**
 - Estimated cloud base: **113 m / 371 ft AGL**; **398 m / 1306 ft ASL**
-- Boundary-layer top: **1000 m / 3281 ft AGL**; **1285 m / 4216 ft ASL**
+- Boundary-layer top: **1045 m / 3428 ft AGL**; **1330 m / 4364 ft ASL**
 - Usable thermal depth above launch: **113 m / 371 ft**; thermals likely to reach launch: **no**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **87%**; rain: **1.0 mm**
 - Reason: Forecast gusts reach 57 km/h; About 1.0 mm rain is forecast; Low cloud is 87%; Forecast mixing depth is unlikely to produce useful thermals above launch
@@ -125,7 +125,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (210°)** at **21.2 km/h**, gusting **41.8 km/h**
 - Estimated cloud base: **325 m / 1066 ft AGL**; **550 m / 1804 ft ASL**
-- Boundary-layer top: **960 m / 3150 ft AGL**; **1185 m / 3888 ft ASL**
+- Boundary-layer top: **1075 m / 3527 ft AGL**; **1300 m / 4265 ft ASL**
 - Usable thermal depth above launch: **325 m / 1066 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **70 W/m²**; CAPE: **20 J/kg**; low cloud: **93%**; rain: **0.0 mm**
 - Reason: Wind is 105° outside the configured site sector; Forecast gusts reach 42 km/h; Low cloud is 93%
@@ -133,7 +133,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (206°)** at **25.6 km/h**, gusting **49.7 km/h**
 - Estimated cloud base: **250 m / 820 ft AGL**; **475 m / 1558 ft ASL**
-- Boundary-layer top: **1035 m / 3396 ft AGL**; **1260 m / 4134 ft ASL**
+- Boundary-layer top: **1050 m / 3445 ft AGL**; **1275 m / 4183 ft ASL**
 - Usable thermal depth above launch: **250 m / 820 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **100%**; rain: **0.1 mm**
 - Reason: Wind is 109° outside the configured site sector; Forecast gusts reach 50 km/h; Low cloud is 100%
@@ -154,7 +154,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (202°)** at **27.0 km/h**, gusting **48.6 km/h**
 - Estimated cloud base: **300 m / 984 ft AGL**; **550 m / 1804 ft ASL**
-- Boundary-layer top: **1250 m / 4101 ft AGL**; **1500 m / 4921 ft ASL**
+- Boundary-layer top: **1240 m / 4068 ft AGL**; **1490 m / 4888 ft ASL**
 - Usable thermal depth above launch: **300 m / 984 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **38 W/m²**; CAPE: **20 J/kg**; low cloud: **100%**; rain: **0.0 mm**
 - Reason: Forecast gusts reach 49 km/h; Low cloud is 100%
@@ -162,7 +162,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (194°)** at **32.8 km/h**, gusting **58.7 km/h**
 - Estimated cloud base: **175 m / 574 ft AGL**; **425 m / 1394 ft ASL**
-- Boundary-layer top: **1010 m / 3314 ft AGL**; **1260 m / 4134 ft ASL**
+- Boundary-layer top: **1050 m / 3445 ft AGL**; **1300 m / 4265 ft ASL**
 - Usable thermal depth above launch: **175 m / 574 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **64%**; rain: **0.8 mm**
 - Reason: Wind is 21° outside the configured site sector; Forecast gusts reach 59 km/h
@@ -183,7 +183,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (204°)** at **22.3 km/h**, gusting **43.2 km/h**
 - Estimated cloud base: **375 m / 1230 ft AGL**; **565 m / 1854 ft ASL**
-- Boundary-layer top: **1085 m / 3560 ft AGL**; **1275 m / 4183 ft ASL**
+- Boundary-layer top: **1100 m / 3609 ft AGL**; **1290 m / 4232 ft ASL**
 - Usable thermal depth above launch: **375 m / 1230 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **70 W/m²**; CAPE: **20 J/kg**; low cloud: **88%**; rain: **0.0 mm**
 - Reason: Hambledon Hill is included in forecasts, but the current PDF wind sector could not be reliably parsed automatically. It cannot receive an automatic GO until the official sector is entered.; Forecast gusts reach 43 km/h; Low cloud is 88%
@@ -191,7 +191,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (194°)** at **27.0 km/h**, gusting **52.2 km/h**
 - Estimated cloud base: **212 m / 696 ft AGL**; **402 m / 1319 ft ASL**
-- Boundary-layer top: **1025 m / 3363 ft AGL**; **1215 m / 3986 ft ASL**
+- Boundary-layer top: **1075 m / 3527 ft AGL**; **1265 m / 4150 ft ASL**
 - Usable thermal depth above launch: **212 m / 696 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **53%**; rain: **0.7 mm**
 - Reason: Hambledon Hill is included in forecasts, but the current PDF wind sector could not be reliably parsed automatically. It cannot receive an automatic GO until the official sector is entered.; Forecast gusts reach 52 km/h
@@ -212,7 +212,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (204°)** at **27.4 km/h**, gusting **49.3 km/h**
 - Estimated cloud base: **375 m / 1230 ft AGL**; **625 m / 2051 ft ASL**
-- Boundary-layer top: **1275 m / 4183 ft AGL**; **1525 m / 5003 ft ASL**
+- Boundary-layer top: **1265 m / 4150 ft AGL**; **1515 m / 4970 ft ASL**
 - Usable thermal depth above launch: **375 m / 1230 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **50 W/m²**; CAPE: **20 J/kg**; low cloud: **63%**; rain: **0.0 mm**
 - Reason: Wind is 111° outside the configured site sector; Forecast gusts reach 49 km/h
@@ -220,7 +220,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (200°)** at **30.6 km/h**, gusting **55.4 km/h**
 - Estimated cloud base: **238 m / 781 ft AGL**; **488 m / 1601 ft ASL**
-- Boundary-layer top: **1015 m / 3330 ft AGL**; **1265 m / 4150 ft ASL**
+- Boundary-layer top: **1060 m / 3478 ft AGL**; **1310 m / 4298 ft ASL**
 - Usable thermal depth above launch: **238 m / 781 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **45%**; rain: **0.3 mm**
 - Reason: Wind is 115° outside the configured site sector; Forecast gusts reach 55 km/h
@@ -241,7 +241,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (198°)** at **25.2 km/h**, gusting **49.3 km/h**
 - Estimated cloud base: **425 m / 1394 ft AGL**; **635 m / 2083 ft ASL**
-- Boundary-layer top: **1215 m / 3986 ft AGL**; **1425 m / 4675 ft ASL**
+- Boundary-layer top: **1220 m / 4003 ft AGL**; **1430 m / 4692 ft ASL**
 - Usable thermal depth above launch: **425 m / 1394 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **68 W/m²**; CAPE: **20 J/kg**; low cloud: **78%**; rain: **0.0 mm**
 - Reason: Wind is 94° outside the configured site sector; Forecast gusts reach 49 km/h
@@ -249,7 +249,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (196°)** at **29.5 km/h**, gusting **58.0 km/h**
 - Estimated cloud base: **238 m / 781 ft AGL**; **448 m / 1470 ft ASL**
-- Boundary-layer top: **1100 m / 3609 ft AGL**; **1310 m / 4298 ft ASL**
+- Boundary-layer top: **1090 m / 3576 ft AGL**; **1300 m / 4265 ft ASL**
 - Usable thermal depth above launch: **238 m / 781 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **100%**; rain: **0.4 mm**
 - Reason: Wind is 96° outside the configured site sector; Forecast gusts reach 58 km/h; Low cloud is 100%
@@ -270,7 +270,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (206°)** at **30.2 km/h**, gusting **56.2 km/h**
 - Estimated cloud base: **275 m / 902 ft AGL**; **492 m / 1614 ft ASL**
-- Boundary-layer top: **945 m / 3100 ft AGL**; **1162 m / 3812 ft ASL**
+- Boundary-layer top: **950 m / 3117 ft AGL**; **1167 m / 3829 ft ASL**
 - Usable thermal depth above launch: **275 m / 902 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **126 W/m²**; CAPE: **0 J/kg**; low cloud: **34%**; rain: **0.0 mm**
 - Reason: Wind is 86° outside the configured site sector; Forecast gusts reach 56 km/h
@@ -278,7 +278,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (202°)** at **29.9 km/h**, gusting **55.1 km/h**
 - Estimated cloud base: **363 m / 1191 ft AGL**; **580 m / 1903 ft ASL**
-- Boundary-layer top: **990 m / 3248 ft AGL**; **1207 m / 3960 ft ASL**
+- Boundary-layer top: **1100 m / 3609 ft AGL**; **1317 m / 4321 ft ASL**
 - Usable thermal depth above launch: **363 m / 1191 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **39%**; rain: **0.0 mm**
 - Reason: Wind is 90° outside the configured site sector; Forecast gusts reach 55 km/h
@@ -299,7 +299,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (198°)** at **26.6 km/h**, gusting **52.6 km/h**
 - Estimated cloud base: **500 m / 1640 ft AGL**; **750 m / 2461 ft ASL**
-- Boundary-layer top: **1295 m / 4249 ft AGL**; **1545 m / 5069 ft ASL**
+- Boundary-layer top: **1240 m / 4068 ft AGL**; **1490 m / 4888 ft ASL**
 - Usable thermal depth above launch: **500 m / 1640 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **56 W/m²**; CAPE: **0 J/kg**; low cloud: **48%**; rain: **0.0 mm**
 - Reason: Wind is 117° outside the configured site sector; Forecast gusts reach 53 km/h
@@ -307,7 +307,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (194°)** at **29.5 km/h**, gusting **58.7 km/h**
 - Estimated cloud base: **288 m / 945 ft AGL**; **538 m / 1765 ft ASL**
-- Boundary-layer top: **1100 m / 3609 ft AGL**; **1350 m / 4429 ft ASL**
+- Boundary-layer top: **1090 m / 3576 ft AGL**; **1340 m / 4396 ft ASL**
 - Usable thermal depth above launch: **288 m / 945 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **66%**; rain: **0.3 mm**
 - Reason: Wind is 121° outside the configured site sector; Forecast gusts reach 59 km/h
@@ -328,7 +328,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-west (216°)** at **31.7 km/h**, gusting **56.9 km/h**
 - Estimated cloud base: **288 m / 945 ft AGL**; **478 m / 1568 ft ASL**
-- Boundary-layer top: **1015 m / 3330 ft AGL**; **1205 m / 3953 ft ASL**
+- Boundary-layer top: **930 m / 3051 ft AGL**; **1120 m / 3675 ft ASL**
 - Usable thermal depth above launch: **288 m / 945 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **110 W/m²**; CAPE: **10 J/kg**; low cloud: **55%**; rain: **0.0 mm**
 - Reason: Wind is 146° outside the configured site sector; Forecast gusts reach 57 km/h
@@ -336,7 +336,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (208°)** at **31.7 km/h**, gusting **56.2 km/h**
 - Estimated cloud base: **400 m / 1312 ft AGL**; **590 m / 1936 ft ASL**
-- Boundary-layer top: **930 m / 3051 ft AGL**; **1120 m / 3675 ft ASL**
+- Boundary-layer top: **1065 m / 3494 ft AGL**; **1255 m / 4117 ft ASL**
 - Usable thermal depth above launch: **400 m / 1312 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **59%**; rain: **0.0 mm**
 - Reason: Wind is 138° outside the configured site sector; Forecast gusts reach 56 km/h
@@ -357,7 +357,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (212°)** at **26.3 km/h**, gusting **50.0 km/h**
 - Estimated cloud base: **325 m / 1066 ft AGL**; **515 m / 1690 ft ASL**
-- Boundary-layer top: **1080 m / 3543 ft AGL**; **1270 m / 4167 ft ASL**
+- Boundary-layer top: **1135 m / 3724 ft AGL**; **1325 m / 4347 ft ASL**
 - Usable thermal depth above launch: **325 m / 1066 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **90 W/m²**; CAPE: **20 J/kg**; low cloud: **73%**; rain: **0.0 mm**
 - Reason: Wind is 112° outside the configured site sector; Forecast gusts reach 50 km/h
@@ -365,7 +365,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (200°)** at **26.3 km/h**, gusting **50.0 km/h**
 - Estimated cloud base: **200 m / 656 ft AGL**; **390 m / 1280 ft ASL**
-- Boundary-layer top: **1100 m / 3609 ft AGL**; **1290 m / 4232 ft ASL**
+- Boundary-layer top: **1055 m / 3461 ft AGL**; **1245 m / 4085 ft ASL**
 - Usable thermal depth above launch: **200 m / 656 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **20 J/kg**; low cloud: **100%**; rain: **0.2 mm**
 - Reason: Wind is 100° outside the configured site sector; Forecast gusts reach 50 km/h; Low cloud is 100%
@@ -386,7 +386,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (200°)** at **27.4 km/h**, gusting **53.3 km/h**
 - Estimated cloud base: **375 m / 1230 ft AGL**; **594 m / 1949 ft ASL**
-- Boundary-layer top: **1215 m / 3986 ft AGL**; **1434 m / 4705 ft ASL**
+- Boundary-layer top: **1220 m / 4003 ft AGL**; **1439 m / 4721 ft ASL**
 - Usable thermal depth above launch: **375 m / 1230 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **63 W/m²**; CAPE: **20 J/kg**; low cloud: **84%**; rain: **0.0 mm**
 - Reason: Wind is 60° outside the configured site sector; Forecast gusts reach 53 km/h; Low cloud is 84%
@@ -394,7 +394,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (198°)** at **32.0 km/h**, gusting **62.3 km/h**
 - Estimated cloud base: **200 m / 656 ft AGL**; **419 m / 1375 ft ASL**
-- Boundary-layer top: **1100 m / 3609 ft AGL**; **1319 m / 4327 ft ASL**
+- Boundary-layer top: **1090 m / 3576 ft AGL**; **1309 m / 4295 ft ASL**
 - Usable thermal depth above launch: **200 m / 656 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **100%**; rain: **0.4 mm**
 - Reason: Wind is 62° outside the configured site sector; Forecast gusts reach 62 km/h; Low cloud is 100%
@@ -415,7 +415,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-west (214°)** at **25.2 km/h**, gusting **48.2 km/h**
 - Estimated cloud base: **275 m / 902 ft AGL**; **546 m / 1791 ft ASL**
-- Boundary-layer top: **1025 m / 3363 ft AGL**; **1296 m / 4252 ft ASL**
+- Boundary-layer top: **1110 m / 3642 ft AGL**; **1381 m / 4531 ft ASL**
 - Usable thermal depth above launch: **275 m / 902 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **68 W/m²**; CAPE: **20 J/kg**; low cloud: **84%**; rain: **0.0 mm**
 - Reason: Wind sector is not verified; Forecast gusts reach 48 km/h; Low cloud is 84%
@@ -423,7 +423,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (204°)** at **27.4 km/h**, gusting **51.8 km/h**
 - Estimated cloud base: **175 m / 574 ft AGL**; **446 m / 1463 ft ASL**
-- Boundary-layer top: **1085 m / 3560 ft AGL**; **1356 m / 4449 ft ASL**
+- Boundary-layer top: **1015 m / 3330 ft AGL**; **1286 m / 4219 ft ASL**
 - Usable thermal depth above launch: **175 m / 574 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **10 J/kg**; low cloud: **100%**; rain: **0.1 mm**
 - Reason: Wind sector is not verified; Forecast gusts reach 52 km/h; Low cloud is 100%
@@ -444,7 +444,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (212°)** at **26.3 km/h**, gusting **50.0 km/h**
 - Estimated cloud base: **300 m / 984 ft AGL**; **520 m / 1706 ft ASL**
-- Boundary-layer top: **1025 m / 3363 ft AGL**; **1245 m / 4085 ft ASL**
+- Boundary-layer top: **1110 m / 3642 ft AGL**; **1330 m / 4364 ft ASL**
 - Usable thermal depth above launch: **300 m / 984 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **88 W/m²**; CAPE: **20 J/kg**; low cloud: **79%**; rain: **0.0 mm**
 - Reason: The public site summary does not state a dependable wind sector, so Park Hill is forecast but cannot receive an automatic GO until the club sector is entered.; Forecast gusts reach 50 km/h
@@ -452,7 +452,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (202°)** at **27.0 km/h**, gusting **51.5 km/h**
 - Estimated cloud base: **175 m / 574 ft AGL**; **395 m / 1296 ft ASL**
-- Boundary-layer top: **1085 m / 3560 ft AGL**; **1305 m / 4281 ft ASL**
+- Boundary-layer top: **1015 m / 3330 ft AGL**; **1235 m / 4052 ft ASL**
 - Usable thermal depth above launch: **175 m / 574 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **20 J/kg**; low cloud: **96%**; rain: **0.2 mm**
 - Reason: The public site summary does not state a dependable wind sector, so Park Hill is forecast but cannot receive an automatic GO until the club sector is entered.; Forecast gusts reach 52 km/h; Low cloud is 96%
@@ -473,7 +473,7 @@
 ### 14:00 — NO GO — very weak thermals
 - Wind: **south-south-west (208°)** at **27.4 km/h**, gusting **51.8 km/h**
 - Estimated cloud base: **300 m / 984 ft AGL**; **550 m / 1804 ft ASL**
-- Boundary-layer top: **1065 m / 3494 ft AGL**; **1315 m / 4314 ft ASL**
+- Boundary-layer top: **1090 m / 3576 ft AGL**; **1340 m / 4396 ft ASL**
 - Usable thermal depth above launch: **300 m / 984 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **71 W/m²**; CAPE: **20 J/kg**; low cloud: **84%**; rain: **0.0 mm**
 - Reason: Bell Hill is included in forecasts, but the current PDF wind sector could not be reliably parsed automatically. It cannot receive an automatic GO until the official sector is entered.; Forecast gusts reach 52 km/h; Low cloud is 84%
@@ -481,7 +481,7 @@
 ### 18:00 — NO GO — very weak thermals
 - Wind: **south-south-west (196°)** at **31.3 km/h**, gusting **59.0 km/h**
 - Estimated cloud base: **175 m / 574 ft AGL**; **425 m / 1394 ft ASL**
-- Boundary-layer top: **1020 m / 3346 ft AGL**; **1270 m / 4167 ft ASL**
+- Boundary-layer top: **1070 m / 3510 ft AGL**; **1320 m / 4331 ft ASL**
 - Usable thermal depth above launch: **175 m / 574 ft**; thermals likely to reach launch: **yes**
 - Solar heating: **0 W/m²**; CAPE: **0 J/kg**; low cloud: **59%**; rain: **1.2 mm**
 - Reason: Bell Hill is included in forecasts, but the current PDF wind sector could not be reliably parsed automatically. It cannot receive an automatic GO until the official sector is entered.; Forecast gusts reach 59 km/h; About 1.2 mm rain is forecast

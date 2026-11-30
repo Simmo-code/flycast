@@ -1,5 +1,5 @@
 {
-  "generated_local": "2026-11-30T18:33:22.288623+00:00",
+  "generated_local": "2026-11-30T20:07:52.589787+00:00",
   "home": {
     "name": "Portchester",
     "lat": 50.846,
@@ -68,10 +68,10 @@
           "solar_wm2": 30,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1190,
-            "agl_ft": 3904,
-            "asl_m": 1450,
-            "asl_ft": 4757
+            "agl_m": 1170,
+            "agl_ft": 3839,
+            "asl_m": 1430,
+            "asl_ft": 4692
           },
           "cloud_base": {
             "agl_m": 287,
@@ -103,10 +103,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1000,
-            "agl_ft": 3281,
-            "asl_m": 1260,
-            "asl_ft": 4134
+            "agl_m": 1045,
+            "agl_ft": 3428,
+            "asl_m": 1305,
+            "asl_ft": 4281
           },
           "cloud_base": {
             "agl_m": 113,
@@ -202,10 +202,10 @@
           "solar_wm2": 57,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1200,
-            "agl_ft": 3937,
-            "asl_m": 1492,
-            "asl_ft": 4895
+            "agl_m": 1195,
+            "agl_ft": 3921,
+            "asl_m": 1487,
+            "asl_ft": 4879
           },
           "cloud_base": {
             "agl_m": 325,
@@ -237,10 +237,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1000,
-            "agl_ft": 3281,
-            "asl_m": 1292,
-            "asl_ft": 4239
+            "agl_m": 1055,
+            "agl_ft": 3461,
+            "asl_m": 1347,
+            "asl_ft": 4419
           },
           "cloud_base": {
             "agl_m": 175,
@@ -334,10 +334,10 @@
           "solar_wm2": 32,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1190,
-            "agl_ft": 3904,
-            "asl_m": 1475,
-            "asl_ft": 4839
+            "agl_m": 1170,
+            "agl_ft": 3839,
+            "asl_m": 1455,
+            "asl_ft": 4774
           },
           "cloud_base": {
             "agl_m": 237,
@@ -369,10 +369,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1000,
-            "agl_ft": 3281,
-            "asl_m": 1285,
-            "asl_ft": 4216
+            "agl_m": 1045,
+            "agl_ft": 3428,
+            "asl_m": 1330,
+            "asl_ft": 4364
           },
           "cloud_base": {
             "agl_m": 113,
@@ -470,10 +470,10 @@
           "solar_wm2": 70,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 960,
-            "agl_ft": 3150,
-            "asl_m": 1185,
-            "asl_ft": 3888
+            "agl_m": 1075,
+            "agl_ft": 3527,
+            "asl_m": 1300,
+            "asl_ft": 4265
           },
           "cloud_base": {
             "agl_m": 325,
@@ -506,10 +506,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1035,
-            "agl_ft": 3396,
-            "asl_m": 1260,
-            "asl_ft": 4134
+            "agl_m": 1050,
+            "agl_ft": 3445,
+            "asl_m": 1275,
+            "asl_ft": 4183
           },
           "cloud_base": {
             "agl_m": 250,
@@ -610,10 +610,10 @@
           "solar_wm2": 38,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1250,
-            "agl_ft": 4101,
-            "asl_m": 1500,
-            "asl_ft": 4921
+            "agl_m": 1240,
+            "agl_ft": 4068,
+            "asl_m": 1490,
+            "asl_ft": 4888
           },
           "cloud_base": {
             "agl_m": 300,
@@ -645,10 +645,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1010,
-            "agl_ft": 3314,
-            "asl_m": 1260,
-            "asl_ft": 4134
+            "agl_m": 1050,
+            "agl_ft": 3445,
+            "asl_m": 1300,
+            "asl_ft": 4265
           },
           "cloud_base": {
             "agl_m": 175,
@@ -748,10 +748,10 @@
           "solar_wm2": 70,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1085,
-            "agl_ft": 3560,
-            "asl_m": 1275,
-            "asl_ft": 4183
+            "agl_m": 1100,
+            "agl_ft": 3609,
+            "asl_m": 1290,
+            "asl_ft": 4232
           },
           "cloud_base": {
             "agl_m": 375,
@@ -784,10 +784,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1025,
-            "agl_ft": 3363,
-            "asl_m": 1215,
-            "asl_ft": 3986
+            "agl_m": 1075,
+            "agl_ft": 3527,
+            "asl_m": 1265,
+            "asl_ft": 4150
           },
           "cloud_base": {
             "agl_m": 212,
@@ -878,10 +878,10 @@
           "solar_wm2": 50,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1275,
-            "agl_ft": 4183,
-            "asl_m": 1525,
-            "asl_ft": 5003
+            "agl_m": 1265,
+            "agl_ft": 4150,
+            "asl_m": 1515,
+            "asl_ft": 4970
           },
           "cloud_base": {
             "agl_m": 375,
@@ -913,10 +913,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1015,
-            "agl_ft": 3330,
-            "asl_m": 1265,
-            "asl_ft": 4150
+            "agl_m": 1060,
+            "agl_ft": 3478,
+            "asl_m": 1310,
+            "asl_ft": 4298
           },
           "cloud_base": {
             "agl_m": 238,
@@ -1016,10 +1016,10 @@
           "solar_wm2": 68,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1215,
-            "agl_ft": 3986,
-            "asl_m": 1425,
-            "asl_ft": 4675
+            "agl_m": 1220,
+            "agl_ft": 4003,
+            "asl_m": 1430,
+            "asl_ft": 4692
           },
           "cloud_base": {
             "agl_m": 425,
@@ -1051,10 +1051,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1100,
-            "agl_ft": 3609,
-            "asl_m": 1310,
-            "asl_ft": 4298
+            "agl_m": 1090,
+            "agl_ft": 3576,
+            "asl_m": 1300,
+            "asl_ft": 4265
           },
           "cloud_base": {
             "agl_m": 238,
@@ -1151,10 +1151,10 @@
           "solar_wm2": 126,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 945,
-            "agl_ft": 3100,
-            "asl_m": 1162,
-            "asl_ft": 3812
+            "agl_m": 950,
+            "agl_ft": 3117,
+            "asl_m": 1167,
+            "asl_ft": 3829
           },
           "cloud_base": {
             "agl_m": 275,
@@ -1186,10 +1186,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 990,
-            "agl_ft": 3248,
-            "asl_m": 1207,
-            "asl_ft": 3960
+            "agl_m": 1100,
+            "agl_ft": 3609,
+            "asl_m": 1317,
+            "asl_ft": 4321
           },
           "cloud_base": {
             "agl_m": 363,
@@ -1290,10 +1290,10 @@
           "solar_wm2": 56,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1295,
-            "agl_ft": 4249,
-            "asl_m": 1545,
-            "asl_ft": 5069
+            "agl_m": 1240,
+            "agl_ft": 4068,
+            "asl_m": 1490,
+            "asl_ft": 4888
           },
           "cloud_base": {
             "agl_m": 500,
@@ -1325,10 +1325,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1100,
-            "agl_ft": 3609,
-            "asl_m": 1350,
-            "asl_ft": 4429
+            "agl_m": 1090,
+            "agl_ft": 3576,
+            "asl_m": 1340,
+            "asl_ft": 4396
           },
           "cloud_base": {
             "agl_m": 288,
@@ -1428,10 +1428,10 @@
           "solar_wm2": 110,
           "cape_jkg": 10,
           "boundary_layer": {
-            "agl_m": 1015,
-            "agl_ft": 3330,
-            "asl_m": 1205,
-            "asl_ft": 3953
+            "agl_m": 930,
+            "agl_ft": 3051,
+            "asl_m": 1120,
+            "asl_ft": 3675
           },
           "cloud_base": {
             "agl_m": 288,
@@ -1463,10 +1463,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 930,
-            "agl_ft": 3051,
-            "asl_m": 1120,
-            "asl_ft": 3675
+            "agl_m": 1065,
+            "agl_ft": 3494,
+            "asl_m": 1255,
+            "asl_ft": 4117
           },
           "cloud_base": {
             "agl_m": 400,
@@ -1563,10 +1563,10 @@
           "solar_wm2": 90,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1080,
-            "agl_ft": 3543,
-            "asl_m": 1270,
-            "asl_ft": 4167
+            "agl_m": 1135,
+            "agl_ft": 3724,
+            "asl_m": 1325,
+            "asl_ft": 4347
           },
           "cloud_base": {
             "agl_m": 325,
@@ -1598,10 +1598,10 @@
           "solar_wm2": 0,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1100,
-            "agl_ft": 3609,
-            "asl_m": 1290,
-            "asl_ft": 4232
+            "agl_m": 1055,
+            "agl_ft": 3461,
+            "asl_m": 1245,
+            "asl_ft": 4085
           },
           "cloud_base": {
             "agl_m": 200,
@@ -1699,10 +1699,10 @@
           "solar_wm2": 63,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1215,
-            "agl_ft": 3986,
-            "asl_m": 1434,
-            "asl_ft": 4705
+            "agl_m": 1220,
+            "agl_ft": 4003,
+            "asl_m": 1439,
+            "asl_ft": 4721
           },
           "cloud_base": {
             "agl_m": 375,
@@ -1735,10 +1735,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1100,
-            "agl_ft": 3609,
-            "asl_m": 1319,
-            "asl_ft": 4327
+            "agl_m": 1090,
+            "agl_ft": 3576,
+            "asl_m": 1309,
+            "asl_ft": 4295
           },
           "cloud_base": {
             "agl_m": 200,
@@ -1836,10 +1836,10 @@
           "solar_wm2": 68,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1025,
-            "agl_ft": 3363,
-            "asl_m": 1296,
-            "asl_ft": 4252
+            "agl_m": 1110,
+            "agl_ft": 3642,
+            "asl_m": 1381,
+            "asl_ft": 4531
           },
           "cloud_base": {
             "agl_m": 275,
@@ -1872,10 +1872,10 @@
           "solar_wm2": 0,
           "cape_jkg": 10,
           "boundary_layer": {
-            "agl_m": 1085,
-            "agl_ft": 3560,
-            "asl_m": 1356,
-            "asl_ft": 4449
+            "agl_m": 1015,
+            "agl_ft": 3330,
+            "asl_m": 1286,
+            "asl_ft": 4219
           },
           "cloud_base": {
             "agl_m": 175,
@@ -1973,10 +1973,10 @@
           "solar_wm2": 88,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1025,
-            "agl_ft": 3363,
-            "asl_m": 1245,
-            "asl_ft": 4085
+            "agl_m": 1110,
+            "agl_ft": 3642,
+            "asl_m": 1330,
+            "asl_ft": 4364
           },
           "cloud_base": {
             "agl_m": 300,
@@ -2008,10 +2008,10 @@
           "solar_wm2": 0,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1085,
-            "agl_ft": 3560,
-            "asl_m": 1305,
-            "asl_ft": 4281
+            "agl_m": 1015,
+            "agl_ft": 3330,
+            "asl_m": 1235,
+            "asl_ft": 4052
           },
           "cloud_base": {
             "agl_m": 175,
@@ -2104,10 +2104,10 @@
           "solar_wm2": 71,
           "cape_jkg": 20,
           "boundary_layer": {
-            "agl_m": 1065,
-            "agl_ft": 3494,
-            "asl_m": 1315,
-            "asl_ft": 4314
+            "agl_m": 1090,
+            "agl_ft": 3576,
+            "asl_m": 1340,
+            "asl_ft": 4396
           },
           "cloud_base": {
             "agl_m": 300,
@@ -2140,10 +2140,10 @@
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 1020,
-            "agl_ft": 3346,
-            "asl_m": 1270,
-            "asl_ft": 4167
+            "agl_m": 1070,
+            "agl_ft": 3510,
+            "asl_m": 1320,
+            "asl_ft": 4331
           },
           "cloud_base": {
             "agl_m": 175,
