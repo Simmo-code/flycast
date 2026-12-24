@@ -1,5 +1,5 @@
 {
-  "generated_local": "2026-12-24T13:22:42.146282+00:00",
+  "generated_local": "2026-12-24T14:46:05.730135+00:00",
   "home": {
     "name": "Portchester",
     "lat": 50.846,
@@ -16,21 +16,21 @@
       "id": "milk-hill",
       "name": "Milk Hill",
       "verdict": "NO GO",
-      "score": 63.9,
+      "score": 64.0,
       "best_period": "18:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 46.4,
-          "wind_direction_deg": 244,
+          "score": 48.6,
+          "wind_direction_deg": 240,
           "wind_direction": "west-south-west",
-          "wind_kmh": 26.6,
-          "gust_kmh": 47.9,
+          "wind_kmh": 24.8,
+          "gust_kmh": 44.6,
           "rain_mm": 0.0,
           "low_cloud_pct": 100,
-          "solar_wm2": 41,
+          "solar_wm2": 33,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 460,
@@ -39,75 +39,39 @@
             "asl_ft": 2444
           },
           "cloud_base": {
-            "agl_m": 450,
-            "agl_ft": 1476,
-            "asl_m": 735,
-            "asl_ft": 2411
+            "agl_m": 488,
+            "agl_ft": 1601,
+            "asl_m": 773,
+            "asl_ft": 2536
           },
           "usable_thermal_depth": {
-            "m": 450,
-            "ft": 1476
+            "m": 460,
+            "ft": 1509
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Forecast gusts reach 48 km/h",
+            "Forecast gusts reach 45 km/h",
             "Low cloud is 100%"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 51.4,
-          "wind_direction_deg": 250,
+          "score": 47.6,
+          "wind_direction_deg": 246,
           "wind_direction": "west-south-west",
-          "wind_kmh": 22.7,
-          "gust_kmh": 40.7,
+          "wind_kmh": 24.8,
+          "gust_kmh": 44.6,
           "rain_mm": 0.0,
-          "low_cloud_pct": 91,
-          "solar_wm2": 35,
+          "low_cloud_pct": 93,
+          "solar_wm2": 40,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 750,
             "agl_ft": 2461,
             "asl_m": 1035,
             "asl_ft": 3396
-          },
-          "cloud_base": {
-            "agl_m": 100,
-            "agl_ft": 328,
-            "asl_m": 385,
-            "asl_ft": 1263
-          },
-          "usable_thermal_depth": {
-            "m": 100,
-            "ft": 328
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": false,
-          "reasons": [
-            "Forecast gusts reach 41 km/h",
-            "Low cloud is 91%",
-            "Forecast mixing depth is unlikely to produce useful thermals above launch"
-          ]
-        },
-        "18:00": {
-          "hour_local": 18,
-          "verdict": "NO GO",
-          "score": 63.9,
-          "wind_direction_deg": 252,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 21.2,
-          "gust_kmh": 38.5,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 98,
-          "solar_wm2": 0,
-          "cape_jkg": 10,
-          "boundary_layer": {
-            "agl_m": 965,
-            "agl_ft": 3166,
-            "asl_m": 1250,
-            "asl_ft": 4101
           },
           "cloud_base": {
             "agl_m": 113,
@@ -122,8 +86,44 @@
           "thermal_strength": "very weak",
           "thermals_reach_launch": false,
           "reasons": [
-            "Forecast gusts reach 38 km/h",
-            "Low cloud is 98%",
+            "Forecast gusts reach 45 km/h",
+            "Low cloud is 93%",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
+          ]
+        },
+        "18:00": {
+          "hour_local": 18,
+          "verdict": "NO GO",
+          "score": 64.0,
+          "wind_direction_deg": 246,
+          "wind_direction": "west-south-west",
+          "wind_kmh": 22.0,
+          "gust_kmh": 40.0,
+          "rain_mm": 0.1,
+          "low_cloud_pct": 91,
+          "solar_wm2": 0,
+          "cape_jkg": 10,
+          "boundary_layer": {
+            "agl_m": 965,
+            "agl_ft": 3166,
+            "asl_m": 1250,
+            "asl_ft": 4101
+          },
+          "cloud_base": {
+            "agl_m": 87,
+            "agl_ft": 285,
+            "asl_m": 372,
+            "asl_ft": 1220
+          },
+          "usable_thermal_depth": {
+            "m": 87,
+            "ft": 285
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": false,
+          "reasons": [
+            "Forecast gusts reach 40 km/h",
+            "Low cloud is 91%",
             "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         }
@@ -152,21 +152,21 @@
       "id": "liddington",
       "name": "Liddington",
       "verdict": "NO GO",
-      "score": 52.4,
+      "score": 53.0,
       "best_period": "11:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 52.4,
-          "wind_direction_deg": 236,
+          "score": 53.0,
+          "wind_direction_deg": 232,
           "wind_direction": "south-west",
-          "wind_kmh": 23.0,
-          "gust_kmh": 41.0,
+          "wind_kmh": 22.7,
+          "gust_kmh": 40.7,
           "rain_mm": 0.0,
           "low_cloud_pct": 100,
-          "solar_wm2": 41,
+          "solar_wm2": 44,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 530,
@@ -175,14 +175,14 @@
             "asl_ft": 2559
           },
           "cloud_base": {
-            "agl_m": 512,
-            "agl_ft": 1680,
-            "asl_m": 762,
-            "asl_ft": 2500
+            "agl_m": 525,
+            "agl_ft": 1722,
+            "asl_m": 775,
+            "asl_ft": 2543
           },
           "usable_thermal_depth": {
-            "m": 512,
-            "ft": 1680
+            "m": 525,
+            "ft": 1722
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
@@ -194,14 +194,14 @@
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 51.7,
-          "wind_direction_deg": 244,
+          "score": 46.9,
+          "wind_direction_deg": 242,
           "wind_direction": "west-south-west",
-          "wind_kmh": 23.0,
-          "gust_kmh": 41.4,
+          "wind_kmh": 26.3,
+          "gust_kmh": 47.2,
           "rain_mm": 0.0,
-          "low_cloud_pct": 88,
-          "solar_wm2": 35,
+          "low_cloud_pct": 80,
+          "solar_wm2": 37,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 820,
@@ -210,32 +210,31 @@
             "asl_ft": 3510
           },
           "cloud_base": {
-            "agl_m": 200,
-            "agl_ft": 656,
-            "asl_m": 450,
-            "asl_ft": 1476
+            "agl_m": 188,
+            "agl_ft": 617,
+            "asl_m": 438,
+            "asl_ft": 1437
           },
           "usable_thermal_depth": {
-            "m": 200,
-            "ft": 656
+            "m": 188,
+            "ft": 617
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Forecast gusts reach 41 km/h",
-            "Low cloud is 88%"
+            "Forecast gusts reach 47 km/h"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 40.3,
-          "wind_direction_deg": 256,
+          "score": 50.4,
+          "wind_direction_deg": 250,
           "wind_direction": "west-south-west",
-          "wind_kmh": 27.7,
-          "gust_kmh": 49.7,
-          "rain_mm": 0.1,
-          "low_cloud_pct": 90,
+          "wind_kmh": 23.0,
+          "gust_kmh": 41.8,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 95,
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
@@ -245,20 +244,20 @@
             "asl_ft": 4019
           },
           "cloud_base": {
-            "agl_m": 238,
-            "agl_ft": 781,
-            "asl_m": 488,
-            "asl_ft": 1601
+            "agl_m": 225,
+            "agl_ft": 738,
+            "asl_m": 475,
+            "asl_ft": 1558
           },
           "usable_thermal_depth": {
-            "m": 238,
-            "ft": 781
+            "m": 225,
+            "ft": 738
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Forecast gusts reach 50 km/h",
-            "Low cloud is 90%"
+            "Forecast gusts reach 42 km/h",
+            "Low cloud is 95%"
           ]
         }
       },
@@ -287,202 +286,30 @@
       }
     },
     {
-      "id": "frocester",
-      "name": "Frocester",
-      "verdict": "NO GO",
-      "score": 42.1,
-      "best_period": "18:00",
-      "verified_for_automatic_go": true,
-      "outlooks": {
-        "11:00": {
-          "hour_local": 11,
-          "verdict": "NO GO",
-          "score": 36.4,
-          "wind_direction_deg": 214,
-          "wind_direction": "south-west",
-          "wind_kmh": 21.6,
-          "gust_kmh": 42.1,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 100,
-          "solar_wm2": 39,
-          "cape_jkg": 0,
-          "boundary_layer": {
-            "agl_m": 560,
-            "agl_ft": 1837,
-            "asl_m": 779,
-            "asl_ft": 2556
-          },
-          "cloud_base": {
-            "agl_m": 450,
-            "agl_ft": 1476,
-            "asl_m": 669,
-            "asl_ft": 2195
-          },
-          "usable_thermal_depth": {
-            "m": 450,
-            "ft": 1476
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": true,
-          "reasons": [
-            "Wind is 46\u00b0 outside the configured site sector",
-            "Forecast gusts reach 42 km/h",
-            "Low cloud is 100%"
-          ]
-        },
-        "14:00": {
-          "hour_local": 14,
-          "verdict": "NO GO",
-          "score": 40.3,
-          "wind_direction_deg": 228,
-          "wind_direction": "south-west",
-          "wind_kmh": 21.6,
-          "gust_kmh": 41.8,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 100,
-          "solar_wm2": 31,
-          "cape_jkg": 0,
-          "boundary_layer": {
-            "agl_m": 895,
-            "agl_ft": 2936,
-            "asl_m": 1114,
-            "asl_ft": 3655
-          },
-          "cloud_base": {
-            "agl_m": 113,
-            "agl_ft": 371,
-            "asl_m": 332,
-            "asl_ft": 1089
-          },
-          "usable_thermal_depth": {
-            "m": 113,
-            "ft": 371
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": false,
-          "reasons": [
-            "Wind is 32\u00b0 outside the configured site sector",
-            "Forecast gusts reach 42 km/h",
-            "Low cloud is 100%",
-            "Forecast mixing depth is unlikely to produce useful thermals above launch"
-          ]
-        },
-        "18:00": {
-          "hour_local": 18,
-          "verdict": "NO GO",
-          "score": 42.1,
-          "wind_direction_deg": 228,
-          "wind_direction": "south-west",
-          "wind_kmh": 19.4,
-          "gust_kmh": 37.8,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 77,
-          "solar_wm2": 0,
-          "cape_jkg": 0,
-          "boundary_layer": {
-            "agl_m": 945,
-            "agl_ft": 3100,
-            "asl_m": 1164,
-            "asl_ft": 3819
-          },
-          "cloud_base": {
-            "agl_m": 137,
-            "agl_ft": 449,
-            "asl_m": 356,
-            "asl_ft": 1168
-          },
-          "usable_thermal_depth": {
-            "m": 137,
-            "ft": 449
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": false,
-          "reasons": [
-            "Wind is 32\u00b0 outside the configured site sector",
-            "Forecast gusts reach 38 km/h",
-            "Forecast mixing depth is unlikely to produce useful thermals above launch"
-          ]
-        }
-      },
-      "site": {
-        "elevation": {
-          "m": 219,
-          "ft": 719
-        },
-        "wind_sectors": [
-          [
-            260,
-            305
-          ]
-        ],
-        "club": "Avon HGPG Club",
-        "access": "Open site subject to Avon rules. Pilot rated; 100 hours is recommended. Local briefing strongly advised. No take-off or landing in the picnic area and no official top landing.",
-        "pilot_level": "Pilot rated; 100 hours recommended",
-        "guide_url": "https://www.avonhgpg.co.uk/site/frocester"
-      },
-      "distance_from_portchester": {
-        "km_straight_line": 126.0
-      }
-    },
-    {
       "id": "harting",
       "name": "Harting Down",
       "verdict": "NO GO",
-      "score": 42.0,
+      "score": 41.7,
       "best_period": "11:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 42.0,
-          "wind_direction_deg": 232,
+          "score": 41.7,
+          "wind_direction_deg": 228,
           "wind_direction": "south-west",
-          "wind_kmh": 16.6,
-          "gust_kmh": 32.8,
+          "wind_kmh": 19.8,
+          "gust_kmh": 38.9,
           "rain_mm": 0.0,
-          "low_cloud_pct": 36,
-          "solar_wm2": 105,
+          "low_cloud_pct": 5,
+          "solar_wm2": 112,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 635,
             "agl_ft": 2083,
             "asl_m": 860,
             "asl_ft": 2822
-          },
-          "cloud_base": {
-            "agl_m": 300,
-            "agl_ft": 984,
-            "asl_m": 525,
-            "asl_ft": 1722
-          },
-          "usable_thermal_depth": {
-            "m": 300,
-            "ft": 984
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": true,
-          "reasons": [
-            "Wind is 83\u00b0 outside the configured site sector"
-          ]
-        },
-        "14:00": {
-          "hour_local": 14,
-          "verdict": "NO GO",
-          "score": 36.0,
-          "wind_direction_deg": 240,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 15.8,
-          "gust_kmh": 30.6,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 91,
-          "solar_wm2": 41,
-          "cape_jkg": 0,
-          "boundary_layer": {
-            "agl_m": 650,
-            "agl_ft": 2133,
-            "asl_m": 875,
-            "asl_ft": 2871
           },
           "cloud_base": {
             "agl_m": 212,
@@ -497,20 +324,57 @@
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 75\u00b0 outside the configured site sector",
-            "Low cloud is 91%"
+            "Wind is 87\u00b0 outside the configured site sector",
+            "Forecast gusts reach 39 km/h"
+          ]
+        },
+        "14:00": {
+          "hour_local": 14,
+          "verdict": "NO GO",
+          "score": 34.5,
+          "wind_direction_deg": 234,
+          "wind_direction": "south-west",
+          "wind_kmh": 20.5,
+          "gust_kmh": 39.6,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 98,
+          "solar_wm2": 29,
+          "cape_jkg": 0,
+          "boundary_layer": {
+            "agl_m": 650,
+            "agl_ft": 2133,
+            "asl_m": 875,
+            "asl_ft": 2871
+          },
+          "cloud_base": {
+            "agl_m": 125,
+            "agl_ft": 410,
+            "asl_m": 350,
+            "asl_ft": 1148
+          },
+          "usable_thermal_depth": {
+            "m": 125,
+            "ft": 410
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": false,
+          "reasons": [
+            "Wind is 81\u00b0 outside the configured site sector",
+            "Forecast gusts reach 40 km/h",
+            "Low cloud is 98%",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 33.6,
-          "wind_direction_deg": 238,
+          "score": 34.3,
+          "wind_direction_deg": 240,
           "wind_direction": "west-south-west",
-          "wind_kmh": 14.8,
-          "gust_kmh": 29.2,
+          "wind_kmh": 16.6,
+          "gust_kmh": 32.4,
           "rain_mm": 0.0,
-          "low_cloud_pct": 100,
+          "low_cloud_pct": 91,
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
@@ -520,20 +384,20 @@
             "asl_ft": 2986
           },
           "cloud_base": {
-            "agl_m": 113,
-            "agl_ft": 371,
-            "asl_m": 338,
-            "asl_ft": 1109
+            "agl_m": 75,
+            "agl_ft": 246,
+            "asl_m": 300,
+            "asl_ft": 984
           },
           "usable_thermal_depth": {
-            "m": 113,
-            "ft": 371
+            "m": 75,
+            "ft": 246
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": false,
           "reasons": [
-            "Wind is 77\u00b0 outside the configured site sector",
-            "Low cloud is 100%",
+            "Wind is 75\u00b0 outside the configured site sector",
+            "Low cloud is 91%",
             "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         }
@@ -563,211 +427,109 @@
       }
     },
     {
-      "id": "devils-dyke",
-      "name": "Devil's Dyke",
+      "id": "frocester",
+      "name": "Frocester",
       "verdict": "NO GO",
-      "score": 42.0,
-      "best_period": "11:00",
+      "score": 41.4,
+      "best_period": "18:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 42.0,
-          "wind_direction_deg": 232,
+          "score": 21.0,
+          "wind_direction_deg": 214,
           "wind_direction": "south-west",
-          "wind_kmh": 19.4,
-          "gust_kmh": 36.4,
+          "wind_kmh": 23.8,
+          "gust_kmh": 45.4,
           "rain_mm": 0.0,
-          "low_cloud_pct": 38,
-          "solar_wm2": 110,
+          "low_cloud_pct": 98,
+          "solar_wm2": 52,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 680,
-            "agl_ft": 2231,
-            "asl_m": 897,
-            "asl_ft": 2943
+            "agl_m": 560,
+            "agl_ft": 1837,
+            "asl_m": 779,
+            "asl_ft": 2556
           },
           "cloud_base": {
-            "agl_m": 287,
-            "agl_ft": 942,
-            "asl_m": 504,
-            "asl_ft": 1654
+            "agl_m": 450,
+            "agl_ft": 1476,
+            "asl_m": 669,
+            "asl_ft": 2195
           },
           "usable_thermal_depth": {
-            "m": 287,
-            "ft": 942
+            "m": 450,
+            "ft": 1476
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 60\u00b0 outside the configured site sector",
-            "Forecast gusts reach 36 km/h"
+            "Wind is 46\u00b0 outside the configured site sector",
+            "Forecast gusts reach 45 km/h",
+            "Low cloud is 98%"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 37.3,
-          "wind_direction_deg": 236,
+          "score": 21.7,
+          "wind_direction_deg": 230,
           "wind_direction": "south-west",
-          "wind_kmh": 20.2,
-          "gust_kmh": 37.8,
+          "wind_kmh": 26.3,
+          "gust_kmh": 50.0,
           "rain_mm": 0.0,
-          "low_cloud_pct": 84,
-          "solar_wm2": 56,
+          "low_cloud_pct": 100,
+          "solar_wm2": 27,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 620,
-            "agl_ft": 2034,
-            "asl_m": 837,
-            "asl_ft": 2746
+            "agl_m": 895,
+            "agl_ft": 2936,
+            "asl_m": 1114,
+            "asl_ft": 3655
           },
           "cloud_base": {
-            "agl_m": 262,
-            "agl_ft": 860,
-            "asl_m": 479,
-            "asl_ft": 1572
+            "agl_m": 113,
+            "agl_ft": 371,
+            "asl_m": 332,
+            "asl_ft": 1089
           },
           "usable_thermal_depth": {
-            "m": 262,
-            "ft": 860
+            "m": 113,
+            "ft": 371
           },
           "thermal_strength": "very weak",
-          "thermals_reach_launch": true,
+          "thermals_reach_launch": false,
           "reasons": [
-            "Wind is 56\u00b0 outside the configured site sector",
-            "Forecast gusts reach 38 km/h",
-            "Low cloud is 84%"
+            "Wind is 30\u00b0 outside the configured site sector",
+            "Forecast gusts reach 50 km/h",
+            "Low cloud is 100%",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 34.0,
-          "wind_direction_deg": 244,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 17.6,
-          "gust_kmh": 32.8,
+          "score": 41.4,
+          "wind_direction_deg": 228,
+          "wind_direction": "south-west",
+          "wind_kmh": 21.6,
+          "gust_kmh": 42.1,
           "rain_mm": 0.0,
-          "low_cloud_pct": 93,
+          "low_cloud_pct": 84,
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 730,
-            "agl_ft": 2395,
-            "asl_m": 947,
-            "asl_ft": 3107
-          },
-          "cloud_base": {
-            "agl_m": 50,
-            "agl_ft": 164,
-            "asl_m": 267,
-            "asl_ft": 876
-          },
-          "usable_thermal_depth": {
-            "m": 50,
-            "ft": 164
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": false,
-          "reasons": [
-            "Wind is 48\u00b0 outside the configured site sector",
-            "Low cloud is 93%",
-            "Forecast mixing depth is unlikely to produce useful thermals above launch"
-          ]
-        }
-      },
-      "site": {
-        "elevation": {
-          "m": 217,
-          "ft": 712
-        },
-        "wind_sectors": [
-          [
-            292,
-            360
-          ],
-          [
-            0,
-            12
-          ]
-        ],
-        "club": "Southern Hang Gliding Club",
-        "access": "SHGC membership or valid visitor pass, BHPA requirements and site briefing rules apply.",
-        "pilot_level": "Follow SHGC site guide",
-        "guide_url": "https://shgc.org.uk/"
-      },
-      "distance_from_portchester": {
-        "km_straight_line": 64.2
-      }
-    },
-    {
-      "id": "whitewool",
-      "name": "Whitewool",
-      "verdict": "NO GO",
-      "score": 41.3,
-      "best_period": "11:00",
-      "verified_for_automatic_go": true,
-      "outlooks": {
-        "11:00": {
-          "hour_local": 11,
-          "verdict": "NO GO",
-          "score": 41.3,
-          "wind_direction_deg": 230,
-          "wind_direction": "south-west",
-          "wind_kmh": 19.4,
-          "gust_kmh": 37.1,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 38,
-          "solar_wm2": 81,
-          "cape_jkg": 0,
-          "boundary_layer": {
-            "agl_m": 580,
-            "agl_ft": 1903,
-            "asl_m": 770,
-            "asl_ft": 2526
-          },
-          "cloud_base": {
-            "agl_m": 262,
-            "agl_ft": 860,
-            "asl_m": 452,
-            "asl_ft": 1483
-          },
-          "usable_thermal_depth": {
-            "m": 262,
-            "ft": 860
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": true,
-          "reasons": [
-            "Wind is 130\u00b0 outside the configured site sector",
-            "Forecast gusts reach 37 km/h"
-          ]
-        },
-        "14:00": {
-          "hour_local": 14,
-          "verdict": "NO GO",
-          "score": 35.4,
-          "wind_direction_deg": 244,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 16.2,
-          "gust_kmh": 31.0,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 92,
-          "solar_wm2": 35,
-          "cape_jkg": 0,
-          "boundary_layer": {
-            "agl_m": 630,
-            "agl_ft": 2067,
-            "asl_m": 820,
-            "asl_ft": 2690
+            "agl_m": 945,
+            "agl_ft": 3100,
+            "asl_m": 1164,
+            "asl_ft": 3819
           },
           "cloud_base": {
             "agl_m": 150,
             "agl_ft": 492,
-            "asl_m": 340,
-            "asl_ft": 1115
+            "asl_m": 369,
+            "asl_ft": 1211
           },
           "usable_thermal_depth": {
             "m": 150,
@@ -776,20 +538,260 @@
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 136\u00b0 outside the configured site sector",
-            "Low cloud is 92%"
+            "Wind is 32\u00b0 outside the configured site sector",
+            "Forecast gusts reach 42 km/h",
+            "Low cloud is 84%"
+          ]
+        }
+      },
+      "site": {
+        "elevation": {
+          "m": 219,
+          "ft": 719
+        },
+        "wind_sectors": [
+          [
+            260,
+            305
+          ]
+        ],
+        "club": "Avon HGPG Club",
+        "access": "Open site subject to Avon rules. Pilot rated; 100 hours is recommended. Local briefing strongly advised. No take-off or landing in the picnic area and no official top landing.",
+        "pilot_level": "Pilot rated; 100 hours recommended",
+        "guide_url": "https://www.avonhgpg.co.uk/site/frocester"
+      },
+      "distance_from_portchester": {
+        "km_straight_line": 126.0
+      }
+    },
+    {
+      "id": "golden-ball",
+      "name": "Golden Ball",
+      "verdict": "NO GO",
+      "score": 41.1,
+      "best_period": "11:00",
+      "verified_for_automatic_go": true,
+      "outlooks": {
+        "11:00": {
+          "hour_local": 11,
+          "verdict": "NO GO",
+          "score": 41.1,
+          "wind_direction_deg": 244,
+          "wind_direction": "west-south-west",
+          "wind_kmh": 19.1,
+          "gust_kmh": 35.6,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 100,
+          "solar_wm2": 48,
+          "cape_jkg": 0,
+          "boundary_layer": {
+            "agl_m": 460,
+            "agl_ft": 1509,
+            "asl_m": 720,
+            "asl_ft": 2362
+          },
+          "cloud_base": {
+            "agl_m": 488,
+            "agl_ft": 1601,
+            "asl_m": 748,
+            "asl_ft": 2454
+          },
+          "usable_thermal_depth": {
+            "m": 460,
+            "ft": 1509
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": true,
+          "reasons": [
+            "Wind is 34\u00b0 outside the configured site sector",
+            "Forecast gusts reach 36 km/h",
+            "Low cloud is 100%"
+          ]
+        },
+        "14:00": {
+          "hour_local": 14,
+          "verdict": "NO GO",
+          "score": 38.8,
+          "wind_direction_deg": 246,
+          "wind_direction": "west-south-west",
+          "wind_kmh": 20.9,
+          "gust_kmh": 38.9,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 90,
+          "solar_wm2": 39,
+          "cape_jkg": 0,
+          "boundary_layer": {
+            "agl_m": 750,
+            "agl_ft": 2461,
+            "asl_m": 1010,
+            "asl_ft": 3314
+          },
+          "cloud_base": {
+            "agl_m": 163,
+            "agl_ft": 535,
+            "asl_m": 423,
+            "asl_ft": 1388
+          },
+          "usable_thermal_depth": {
+            "m": 163,
+            "ft": 535
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": true,
+          "reasons": [
+            "Wind is 36\u00b0 outside the configured site sector",
+            "Forecast gusts reach 39 km/h",
+            "Low cloud is 90%"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 33.5,
+          "score": 37.1,
           "wind_direction_deg": 246,
           "wind_direction": "west-south-west",
-          "wind_kmh": 15.8,
-          "gust_kmh": 30.2,
+          "wind_kmh": 20.5,
+          "gust_kmh": 38.5,
           "rain_mm": 0.0,
-          "low_cloud_pct": 99,
+          "low_cloud_pct": 95,
+          "solar_wm2": 0,
+          "cape_jkg": 10,
+          "boundary_layer": {
+            "agl_m": 965,
+            "agl_ft": 3166,
+            "asl_m": 1225,
+            "asl_ft": 4019
+          },
+          "cloud_base": {
+            "agl_m": 87,
+            "agl_ft": 285,
+            "asl_m": 347,
+            "asl_ft": 1138
+          },
+          "usable_thermal_depth": {
+            "m": 87,
+            "ft": 285
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": false,
+          "reasons": [
+            "Wind is 36\u00b0 outside the configured site sector",
+            "Forecast gusts reach 38 km/h",
+            "Low cloud is 95%",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
+          ]
+        }
+      },
+      "site": {
+        "elevation": {
+          "m": 260,
+          "ft": 853
+        },
+        "wind_sectors": [
+          [
+            135,
+            210
+          ]
+        ],
+        "club": "Thames Valley HGC",
+        "access": "Sensitive XC-only site with strict launch and landing rules. Check current club status.",
+        "pilot_level": "Pilot plus 100 hours",
+        "guide_url": "https://www.tvhgc.co.uk/sites/"
+      },
+      "distance_from_portchester": {
+        "km_straight_line": 72.6
+      }
+    },
+    {
+      "id": "whitewool",
+      "name": "Whitewool",
+      "verdict": "NO GO",
+      "score": 41.0,
+      "best_period": "11:00",
+      "verified_for_automatic_go": true,
+      "outlooks": {
+        "11:00": {
+          "hour_local": 11,
+          "verdict": "NO GO",
+          "score": 41.0,
+          "wind_direction_deg": 222,
+          "wind_direction": "south-west",
+          "wind_kmh": 19.4,
+          "gust_kmh": 37.4,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 52,
+          "solar_wm2": 90,
+          "cape_jkg": 0,
+          "boundary_layer": {
+            "agl_m": 580,
+            "agl_ft": 1903,
+            "asl_m": 770,
+            "asl_ft": 2526
+          },
+          "cloud_base": {
+            "agl_m": 225,
+            "agl_ft": 738,
+            "asl_m": 415,
+            "asl_ft": 1362
+          },
+          "usable_thermal_depth": {
+            "m": 225,
+            "ft": 738
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": true,
+          "reasons": [
+            "Wind is 122\u00b0 outside the configured site sector",
+            "Forecast gusts reach 37 km/h"
+          ]
+        },
+        "14:00": {
+          "hour_local": 14,
+          "verdict": "NO GO",
+          "score": 34.1,
+          "wind_direction_deg": 236,
+          "wind_direction": "south-west",
+          "wind_kmh": 18.4,
+          "gust_kmh": 35.6,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 100,
+          "solar_wm2": 26,
+          "cape_jkg": 0,
+          "boundary_layer": {
+            "agl_m": 630,
+            "agl_ft": 2067,
+            "asl_m": 820,
+            "asl_ft": 2690
+          },
+          "cloud_base": {
+            "agl_m": 100,
+            "agl_ft": 328,
+            "asl_m": 290,
+            "asl_ft": 951
+          },
+          "usable_thermal_depth": {
+            "m": 100,
+            "ft": 328
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": false,
+          "reasons": [
+            "Wind is 136\u00b0 outside the configured site sector",
+            "Forecast gusts reach 36 km/h",
+            "Low cloud is 100%",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
+          ]
+        },
+        "18:00": {
+          "hour_local": 18,
+          "verdict": "NO GO",
+          "score": 34.1,
+          "wind_direction_deg": 242,
+          "wind_direction": "west-south-west",
+          "wind_kmh": 17.6,
+          "gust_kmh": 33.8,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 91,
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
@@ -799,20 +801,20 @@
             "asl_ft": 2871
           },
           "cloud_base": {
-            "agl_m": 75,
-            "agl_ft": 246,
-            "asl_m": 265,
-            "asl_ft": 869
+            "agl_m": 38,
+            "agl_ft": 125,
+            "asl_m": 228,
+            "asl_ft": 748
           },
           "usable_thermal_depth": {
-            "m": 75,
-            "ft": 246
+            "m": 38,
+            "ft": 125
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": false,
           "reasons": [
-            "Wind is 134\u00b0 outside the configured site sector",
-            "Low cloud is 99%",
+            "Wind is 138\u00b0 outside the configured site sector",
+            "Low cloud is 91%",
             "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         }
@@ -841,21 +843,21 @@
       "id": "leckhampton",
       "name": "Leckhampton",
       "verdict": "NO GO",
-      "score": 38.3,
+      "score": 40.4,
       "best_period": "11:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 38.3,
-          "wind_direction_deg": 230,
+          "score": 40.4,
+          "wind_direction_deg": 224,
           "wind_direction": "south-west",
-          "wind_kmh": 20.2,
-          "gust_kmh": 39.6,
+          "wind_kmh": 21.2,
+          "gust_kmh": 41.8,
           "rain_mm": 0.0,
-          "low_cloud_pct": 83,
-          "solar_wm2": 37,
+          "low_cloud_pct": 70,
+          "solar_wm2": 64,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 560,
@@ -864,34 +866,33 @@
             "asl_ft": 2657
           },
           "cloud_base": {
-            "agl_m": 500,
-            "agl_ft": 1640,
-            "asl_m": 750,
-            "asl_ft": 2461
+            "agl_m": 537,
+            "agl_ft": 1762,
+            "asl_m": 787,
+            "asl_ft": 2582
           },
           "usable_thermal_depth": {
-            "m": 500,
-            "ft": 1640
+            "m": 537,
+            "ft": 1762
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 85\u00b0 outside the configured site sector",
-            "Forecast gusts reach 40 km/h",
-            "Low cloud is 83%"
+            "Wind is 91\u00b0 outside the configured site sector",
+            "Forecast gusts reach 42 km/h"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 34.1,
-          "wind_direction_deg": 226,
+          "score": 14.6,
+          "wind_direction_deg": 228,
           "wind_direction": "south-west",
-          "wind_kmh": 20.2,
-          "gust_kmh": 39.2,
+          "wind_kmh": 26.3,
+          "gust_kmh": 51.5,
           "rain_mm": 0.0,
-          "low_cloud_pct": 100,
-          "solar_wm2": 33,
+          "low_cloud_pct": 98,
+          "solar_wm2": 40,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 860,
@@ -900,32 +901,32 @@
             "asl_ft": 3642
           },
           "cloud_base": {
-            "agl_m": 62,
-            "agl_ft": 203,
-            "asl_m": 312,
-            "asl_ft": 1024
+            "agl_m": 100,
+            "agl_ft": 328,
+            "asl_m": 350,
+            "asl_ft": 1148
           },
           "usable_thermal_depth": {
-            "m": 62,
-            "ft": 203
+            "m": 100,
+            "ft": 328
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": false,
           "reasons": [
-            "Wind is 89\u00b0 outside the configured site sector",
-            "Forecast gusts reach 39 km/h",
-            "Low cloud is 100%",
+            "Wind is 87\u00b0 outside the configured site sector",
+            "Forecast gusts reach 52 km/h",
+            "Low cloud is 98%",
             "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 35.2,
+          "score": 35.1,
           "wind_direction_deg": 230,
           "wind_direction": "south-west",
-          "wind_kmh": 19.4,
-          "gust_kmh": 38.2,
+          "wind_kmh": 20.2,
+          "gust_kmh": 40.0,
           "rain_mm": 0.0,
           "low_cloud_pct": 91,
           "solar_wm2": 0,
@@ -937,20 +938,20 @@
             "asl_ft": 3953
           },
           "cloud_base": {
-            "agl_m": 238,
-            "agl_ft": 781,
-            "asl_m": 488,
-            "asl_ft": 1601
+            "agl_m": 225,
+            "agl_ft": 738,
+            "asl_m": 475,
+            "asl_ft": 1558
           },
           "usable_thermal_depth": {
-            "m": 238,
-            "ft": 781
+            "m": 225,
+            "ft": 738
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
             "Wind is 85\u00b0 outside the configured site sector",
-            "Forecast gusts reach 38 km/h",
+            "Forecast gusts reach 40 km/h",
             "Low cloud is 91%"
           ]
         }
@@ -980,163 +981,165 @@
       }
     },
     {
-      "id": "golden-ball",
-      "name": "Golden Ball",
+      "id": "devils-dyke",
+      "name": "Devil's Dyke",
       "verdict": "NO GO",
-      "score": 37.9,
+      "score": 40.0,
       "best_period": "11:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 37.9,
-          "wind_direction_deg": 248,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 20.2,
-          "gust_kmh": 38.2,
+          "score": 40.0,
+          "wind_direction_deg": 228,
+          "wind_direction": "south-west",
+          "wind_kmh": 21.2,
+          "gust_kmh": 39.2,
           "rain_mm": 0.0,
-          "low_cloud_pct": 100,
-          "solar_wm2": 38,
+          "low_cloud_pct": 67,
+          "solar_wm2": 118,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 460,
-            "agl_ft": 1509,
-            "asl_m": 720,
-            "asl_ft": 2362
+            "agl_m": 680,
+            "agl_ft": 2231,
+            "asl_m": 897,
+            "asl_ft": 2943
           },
           "cloud_base": {
-            "agl_m": 462,
-            "agl_ft": 1516,
-            "asl_m": 722,
-            "asl_ft": 2369
+            "agl_m": 200,
+            "agl_ft": 656,
+            "asl_m": 417,
+            "asl_ft": 1368
           },
           "usable_thermal_depth": {
-            "m": 460,
-            "ft": 1509
+            "m": 200,
+            "ft": 656
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 38\u00b0 outside the configured site sector",
-            "Forecast gusts reach 38 km/h",
-            "Low cloud is 100%"
+            "Wind is 64\u00b0 outside the configured site sector",
+            "Forecast gusts reach 39 km/h"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 35.7,
-          "wind_direction_deg": 252,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 19.4,
-          "gust_kmh": 36.7,
+          "score": 19.9,
+          "wind_direction_deg": 236,
+          "wind_direction": "south-west",
+          "wind_kmh": 24.1,
+          "gust_kmh": 44.3,
           "rain_mm": 0.0,
-          "low_cloud_pct": 88,
-          "solar_wm2": 35,
+          "low_cloud_pct": 89,
+          "solar_wm2": 40,
           "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 750,
-            "agl_ft": 2461,
-            "asl_m": 1010,
-            "asl_ft": 3314
+            "agl_m": 620,
+            "agl_ft": 2034,
+            "asl_m": 837,
+            "asl_ft": 2746
           },
           "cloud_base": {
-            "agl_m": 137,
-            "agl_ft": 449,
-            "asl_m": 397,
-            "asl_ft": 1302
+            "agl_m": 225,
+            "agl_ft": 738,
+            "asl_m": 442,
+            "asl_ft": 1450
           },
           "usable_thermal_depth": {
-            "m": 137,
-            "ft": 449
+            "m": 225,
+            "ft": 738
           },
           "thermal_strength": "very weak",
-          "thermals_reach_launch": false,
+          "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 42\u00b0 outside the configured site sector",
-            "Forecast gusts reach 37 km/h",
-            "Low cloud is 88%",
-            "Forecast mixing depth is unlikely to produce useful thermals above launch"
+            "Wind is 56\u00b0 outside the configured site sector",
+            "Forecast gusts reach 44 km/h",
+            "Low cloud is 89%"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 34.2,
-          "wind_direction_deg": 254,
+          "score": 33.2,
+          "wind_direction_deg": 244,
           "wind_direction": "west-south-west",
-          "wind_kmh": 19.1,
-          "gust_kmh": 35.6,
+          "wind_kmh": 21.2,
+          "gust_kmh": 39.2,
           "rain_mm": 0.0,
-          "low_cloud_pct": 95,
+          "low_cloud_pct": 100,
           "solar_wm2": 0,
-          "cape_jkg": 10,
+          "cape_jkg": 0,
           "boundary_layer": {
-            "agl_m": 965,
-            "agl_ft": 3166,
-            "asl_m": 1225,
-            "asl_ft": 4019
+            "agl_m": 730,
+            "agl_ft": 2395,
+            "asl_m": 947,
+            "asl_ft": 3107
           },
           "cloud_base": {
-            "agl_m": 113,
-            "agl_ft": 371,
-            "asl_m": 373,
-            "asl_ft": 1224
+            "agl_m": 38,
+            "agl_ft": 125,
+            "asl_m": 255,
+            "asl_ft": 837
           },
           "usable_thermal_depth": {
-            "m": 113,
-            "ft": 371
+            "m": 38,
+            "ft": 125
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": false,
           "reasons": [
-            "Wind is 44\u00b0 outside the configured site sector",
-            "Forecast gusts reach 36 km/h",
-            "Low cloud is 95%",
+            "Wind is 48\u00b0 outside the configured site sector",
+            "Forecast gusts reach 39 km/h",
+            "Low cloud is 100%",
             "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         }
       },
       "site": {
         "elevation": {
-          "m": 260,
-          "ft": 853
+          "m": 217,
+          "ft": 712
         },
         "wind_sectors": [
           [
-            135,
-            210
+            292,
+            360
+          ],
+          [
+            0,
+            12
           ]
         ],
-        "club": "Thames Valley HGC",
-        "access": "Sensitive XC-only site with strict launch and landing rules. Check current club status.",
-        "pilot_level": "Pilot plus 100 hours",
-        "guide_url": "https://www.tvhgc.co.uk/sites/"
+        "club": "Southern Hang Gliding Club",
+        "access": "SHGC membership or valid visitor pass, BHPA requirements and site briefing rules apply.",
+        "pilot_level": "Follow SHGC site guide",
+        "guide_url": "https://shgc.org.uk/"
       },
       "distance_from_portchester": {
-        "km_straight_line": 72.6
+        "km_straight_line": 64.2
       }
     },
     {
       "id": "selsley-common",
       "name": "Selsley Common",
       "verdict": "NO GO",
-      "score": 36.3,
+      "score": 37.2,
       "best_period": "11:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 36.3,
-          "wind_direction_deg": 218,
+          "score": 37.2,
+          "wind_direction_deg": 224,
           "wind_direction": "south-west",
-          "wind_kmh": 17.6,
-          "gust_kmh": 34.6,
+          "wind_kmh": 20.9,
+          "gust_kmh": 40.7,
           "rain_mm": 0.0,
-          "low_cloud_pct": 100,
-          "solar_wm2": 31,
+          "low_cloud_pct": 98,
+          "solar_wm2": 64,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 560,
@@ -1157,21 +1160,22 @@
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 74\u00b0 outside the configured site sector",
-            "Low cloud is 100%"
+            "Wind is 68\u00b0 outside the configured site sector",
+            "Forecast gusts reach 41 km/h",
+            "Low cloud is 98%"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 34.2,
+          "score": 16.5,
           "wind_direction_deg": 238,
           "wind_direction": "west-south-west",
-          "wind_kmh": 21.6,
-          "gust_kmh": 41.8,
+          "wind_kmh": 24.8,
+          "gust_kmh": 48.2,
           "rain_mm": 0.0,
           "low_cloud_pct": 100,
-          "solar_wm2": 30,
+          "solar_wm2": 27,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 895,
@@ -1193,7 +1197,7 @@
           "thermals_reach_launch": false,
           "reasons": [
             "Wind is 54\u00b0 outside the configured site sector",
-            "Forecast gusts reach 42 km/h",
+            "Forecast gusts reach 48 km/h",
             "Low cloud is 100%",
             "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
@@ -1201,13 +1205,13 @@
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 34.9,
-          "wind_direction_deg": 234,
+          "score": 34.5,
+          "wind_direction_deg": 236,
           "wind_direction": "south-west",
-          "wind_kmh": 19.1,
-          "gust_kmh": 37.4,
+          "wind_kmh": 21.6,
+          "gust_kmh": 42.1,
           "rain_mm": 0.0,
-          "low_cloud_pct": 89,
+          "low_cloud_pct": 93,
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
@@ -1217,22 +1221,21 @@
             "asl_ft": 3789
           },
           "cloud_base": {
-            "agl_m": 137,
-            "agl_ft": 449,
-            "asl_m": 347,
-            "asl_ft": 1138
+            "agl_m": 150,
+            "agl_ft": 492,
+            "asl_m": 360,
+            "asl_ft": 1181
           },
           "usable_thermal_depth": {
-            "m": 137,
-            "ft": 449
+            "m": 150,
+            "ft": 492
           },
           "thermal_strength": "very weak",
-          "thermals_reach_launch": false,
+          "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 58\u00b0 outside the configured site sector",
-            "Forecast gusts reach 37 km/h",
-            "Low cloud is 89%",
-            "Forecast mixing depth is unlikely to produce useful thermals above launch"
+            "Wind is 56\u00b0 outside the configured site sector",
+            "Forecast gusts reach 42 km/h",
+            "Low cloud is 93%"
           ]
         }
       },
@@ -1260,21 +1263,21 @@
       "id": "tan-hill",
       "name": "Tan Hill",
       "verdict": "NO GO",
-      "score": 36.1,
-      "best_period": "11:00",
+      "score": 36.4,
+      "best_period": "14:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 36.1,
-          "wind_direction_deg": 252,
+          "score": 36.0,
+          "wind_direction_deg": 248,
           "wind_direction": "west-south-west",
-          "wind_kmh": 22.0,
-          "gust_kmh": 40.3,
+          "wind_kmh": 21.6,
+          "gust_kmh": 39.2,
           "rain_mm": 0.0,
           "low_cloud_pct": 100,
-          "solar_wm2": 31,
+          "solar_wm2": 24,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 435,
@@ -1283,10 +1286,10 @@
             "asl_ft": 2385
           },
           "cloud_base": {
-            "agl_m": 525,
-            "agl_ft": 1722,
-            "asl_m": 817,
-            "asl_ft": 2680
+            "agl_m": 537,
+            "agl_ft": 1762,
+            "asl_m": 829,
+            "asl_ft": 2720
           },
           "usable_thermal_depth": {
             "m": 435,
@@ -1295,22 +1298,22 @@
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 72\u00b0 outside the configured site sector",
-            "Forecast gusts reach 40 km/h",
+            "Wind is 68\u00b0 outside the configured site sector",
+            "Forecast gusts reach 39 km/h",
             "Low cloud is 100%"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 36.0,
-          "wind_direction_deg": 258,
+          "score": 36.4,
+          "wind_direction_deg": 254,
           "wind_direction": "west-south-west",
-          "wind_kmh": 18.7,
-          "gust_kmh": 33.8,
+          "wind_kmh": 21.2,
+          "gust_kmh": 38.5,
           "rain_mm": 0.0,
-          "low_cloud_pct": 88,
-          "solar_wm2": 38,
+          "low_cloud_pct": 86,
+          "solar_wm2": 40,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 755,
@@ -1319,34 +1322,35 @@
             "asl_ft": 3435
           },
           "cloud_base": {
-            "agl_m": 175,
-            "agl_ft": 574,
-            "asl_m": 467,
-            "asl_ft": 1532
+            "agl_m": 200,
+            "agl_ft": 656,
+            "asl_m": 492,
+            "asl_ft": 1614
           },
           "usable_thermal_depth": {
-            "m": 175,
-            "ft": 574
+            "m": 200,
+            "ft": 656
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 78\u00b0 outside the configured site sector",
-            "Low cloud is 88%"
+            "Wind is 74\u00b0 outside the configured site sector",
+            "Forecast gusts reach 38 km/h",
+            "Low cloud is 86%"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 34.5,
-          "wind_direction_deg": 258,
+          "score": 35.6,
+          "wind_direction_deg": 250,
           "wind_direction": "west-south-west",
-          "wind_kmh": 17.3,
-          "gust_kmh": 31.3,
+          "wind_kmh": 16.6,
+          "gust_kmh": 29.9,
           "rain_mm": 0.0,
-          "low_cloud_pct": 95,
+          "low_cloud_pct": 80,
           "solar_wm2": 0,
-          "cape_jkg": 0,
+          "cape_jkg": 10,
           "boundary_layer": {
             "agl_m": 1050,
             "agl_ft": 3445,
@@ -1354,20 +1358,20 @@
             "asl_ft": 4403
           },
           "cloud_base": {
-            "agl_m": 175,
-            "agl_ft": 574,
-            "asl_m": 467,
-            "asl_ft": 1532
+            "agl_m": 87,
+            "agl_ft": 285,
+            "asl_m": 379,
+            "asl_ft": 1243
           },
           "usable_thermal_depth": {
-            "m": 175,
-            "ft": 574
+            "m": 87,
+            "ft": 285
           },
           "thermal_strength": "very weak",
-          "thermals_reach_launch": true,
+          "thermals_reach_launch": false,
           "reasons": [
-            "Wind is 78\u00b0 outside the configured site sector",
-            "Low cloud is 95%"
+            "Wind is 70\u00b0 outside the configured site sector",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         }
       },
@@ -1395,21 +1399,21 @@
       "id": "park-hill",
       "name": "Park Hill, East Meon",
       "verdict": "NO GO",
-      "score": 35.2,
+      "score": 33.4,
       "best_period": "11:00",
       "verified_for_automatic_go": false,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 35.2,
-          "wind_direction_deg": 234,
+          "score": 33.4,
+          "wind_direction_deg": 226,
           "wind_direction": "south-west",
-          "wind_kmh": 20.5,
-          "gust_kmh": 38.2,
+          "wind_kmh": 20.9,
+          "gust_kmh": 39.2,
           "rain_mm": 0.0,
-          "low_cloud_pct": 44,
-          "solar_wm2": 78,
+          "low_cloud_pct": 67,
+          "solar_wm2": 88,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 580,
@@ -1418,33 +1422,33 @@
             "asl_ft": 2625
           },
           "cloud_base": {
-            "agl_m": 262,
-            "agl_ft": 860,
-            "asl_m": 482,
-            "asl_ft": 1581
+            "agl_m": 200,
+            "agl_ft": 656,
+            "asl_m": 420,
+            "asl_ft": 1378
           },
           "usable_thermal_depth": {
-            "m": 262,
-            "ft": 860
+            "m": 200,
+            "ft": 656
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
             "The public site summary does not state a dependable wind sector, so Park Hill is forecast but cannot receive an automatic GO until the club sector is entered.",
-            "Forecast gusts reach 38 km/h"
+            "Forecast gusts reach 39 km/h"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 29.0,
-          "wind_direction_deg": 246,
+          "score": 28.1,
+          "wind_direction_deg": 238,
           "wind_direction": "west-south-west",
-          "wind_kmh": 17.6,
-          "gust_kmh": 33.5,
+          "wind_kmh": 20.2,
+          "gust_kmh": 37.8,
           "rain_mm": 0.0,
-          "low_cloud_pct": 95,
-          "solar_wm2": 35,
+          "low_cloud_pct": 100,
+          "solar_wm2": 25,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 635,
@@ -1453,33 +1457,34 @@
             "asl_ft": 2805
           },
           "cloud_base": {
-            "agl_m": 137,
-            "agl_ft": 449,
-            "asl_m": 357,
-            "asl_ft": 1171
+            "agl_m": 100,
+            "agl_ft": 328,
+            "asl_m": 320,
+            "asl_ft": 1050
           },
           "usable_thermal_depth": {
-            "m": 137,
-            "ft": 449
+            "m": 100,
+            "ft": 328
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": false,
           "reasons": [
             "The public site summary does not state a dependable wind sector, so Park Hill is forecast but cannot receive an automatic GO until the club sector is entered.",
-            "Low cloud is 95%",
+            "Forecast gusts reach 38 km/h",
+            "Low cloud is 100%",
             "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 27.5,
-          "wind_direction_deg": 250,
+          "score": 27.8,
+          "wind_direction_deg": 248,
           "wind_direction": "west-south-west",
-          "wind_kmh": 18.4,
-          "gust_kmh": 35.3,
+          "wind_kmh": 19.8,
+          "gust_kmh": 37.4,
           "rain_mm": 0.0,
-          "low_cloud_pct": 98,
+          "low_cloud_pct": 94,
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
@@ -1489,21 +1494,21 @@
             "asl_ft": 3018
           },
           "cloud_base": {
-            "agl_m": 62,
-            "agl_ft": 203,
-            "asl_m": 282,
-            "asl_ft": 925
+            "agl_m": 38,
+            "agl_ft": 125,
+            "asl_m": 258,
+            "asl_ft": 846
           },
           "usable_thermal_depth": {
-            "m": 62,
-            "ft": 203
+            "m": 38,
+            "ft": 125
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": false,
           "reasons": [
             "The public site summary does not state a dependable wind sector, so Park Hill is forecast but cannot receive an automatic GO until the club sector is entered.",
-            "Forecast gusts reach 35 km/h",
-            "Low cloud is 98%",
+            "Forecast gusts reach 37 km/h",
+            "Low cloud is 94%",
             "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         }
@@ -1524,162 +1529,24 @@
       }
     },
     {
-      "id": "butser-west",
-      "name": "Butser West",
+      "id": "hambledon-hill",
+      "name": "Hambledon Hill",
       "verdict": "NO GO",
-      "score": 35.1,
+      "score": 31.6,
       "best_period": "11:00",
       "verified_for_automatic_go": false,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 35.1,
-          "wind_direction_deg": 234,
-          "wind_direction": "south-west",
-          "wind_kmh": 21.2,
-          "gust_kmh": 41.8,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 51,
-          "solar_wm2": 83,
-          "cape_jkg": 0,
-          "boundary_layer": {
-            "agl_m": 580,
-            "agl_ft": 1903,
-            "asl_m": 851,
-            "asl_ft": 2792
-          },
-          "cloud_base": {
-            "agl_m": 250,
-            "agl_ft": 820,
-            "asl_m": 521,
-            "asl_ft": 1709
-          },
-          "usable_thermal_depth": {
-            "m": 250,
-            "ft": 820
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": true,
-          "reasons": [
-            "Wind sector is not verified",
-            "Forecast gusts reach 42 km/h"
-          ]
-        },
-        "14:00": {
-          "hour_local": 14,
-          "verdict": "NO GO",
-          "score": 29.1,
-          "wind_direction_deg": 250,
+          "score": 31.6,
+          "wind_direction_deg": 240,
           "wind_direction": "west-south-west",
-          "wind_kmh": 21.2,
-          "gust_kmh": 40.7,
+          "wind_kmh": 17.6,
+          "gust_kmh": 33.8,
           "rain_mm": 0.0,
-          "low_cloud_pct": 95,
-          "solar_wm2": 40,
-          "cape_jkg": 0,
-          "boundary_layer": {
-            "agl_m": 635,
-            "agl_ft": 2083,
-            "asl_m": 906,
-            "asl_ft": 2972
-          },
-          "cloud_base": {
-            "agl_m": 137,
-            "agl_ft": 449,
-            "asl_m": 408,
-            "asl_ft": 1339
-          },
-          "usable_thermal_depth": {
-            "m": 137,
-            "ft": 449
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": false,
-          "reasons": [
-            "Wind sector is not verified",
-            "Forecast gusts reach 41 km/h",
-            "Low cloud is 95%",
-            "Forecast mixing depth is unlikely to produce useful thermals above launch"
-          ]
-        },
-        "18:00": {
-          "hour_local": 18,
-          "verdict": "NO GO",
-          "score": 27.3,
-          "wind_direction_deg": 252,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 22.0,
-          "gust_kmh": 42.5,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 100,
-          "solar_wm2": 0,
-          "cape_jkg": 0,
-          "boundary_layer": {
-            "agl_m": 700,
-            "agl_ft": 2297,
-            "asl_m": 971,
-            "asl_ft": 3186
-          },
-          "cloud_base": {
-            "agl_m": 62,
-            "agl_ft": 203,
-            "asl_m": 333,
-            "asl_ft": 1093
-          },
-          "usable_thermal_depth": {
-            "m": 62,
-            "ft": 203
-          },
-          "thermal_strength": "very weak",
-          "thermals_reach_launch": false,
-          "reasons": [
-            "Wind sector is not verified",
-            "Forecast gusts reach 42 km/h",
-            "Low cloud is 100%",
-            "Forecast mixing depth is unlikely to produce useful thermals above launch"
-          ]
-        }
-      },
-      "site": {
-        "elevation": {
-          "m": 271,
-          "ft": 889
-        },
-        "wind_sectors": [
-          [
-            225,
-            295
-          ]
-        ],
-        "club": "Sky Surfing Club",
-        "access": "Check the current club site guide and status before travel.",
-        "pilot_level": "Follow current club rules",
-        "guide_url": "https://skysurfingclub.co.uk/site_guide/"
-      },
-      "distance_from_portchester": {
-        "km_straight_line": 17.7
-      }
-    },
-    {
-      "id": "hambledon-hill",
-      "name": "Hambledon Hill",
-      "verdict": "NO GO",
-      "score": 31.4,
-      "best_period": "14:00",
-      "verified_for_automatic_go": false,
-      "outlooks": {
-        "11:00": {
-          "hour_local": 11,
-          "verdict": "NO GO",
-          "score": 31.3,
-          "wind_direction_deg": 246,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 20.9,
-          "gust_kmh": 39.2,
-          "rain_mm": 0.0,
-          "low_cloud_pct": 89,
-          "solar_wm2": 56,
+          "low_cloud_pct": 88,
+          "solar_wm2": 74,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 530,
@@ -1688,34 +1555,33 @@
             "asl_ft": 2362
           },
           "cloud_base": {
-            "agl_m": 350,
-            "agl_ft": 1148,
-            "asl_m": 540,
-            "asl_ft": 1772
+            "agl_m": 325,
+            "agl_ft": 1066,
+            "asl_m": 515,
+            "asl_ft": 1690
           },
           "usable_thermal_depth": {
-            "m": 350,
-            "ft": 1148
+            "m": 325,
+            "ft": 1066
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
             "Hambledon Hill is included in forecasts, but the current PDF wind sector could not be reliably parsed automatically. It cannot receive an automatic GO until the official sector is entered.",
-            "Forecast gusts reach 39 km/h",
-            "Low cloud is 89%"
+            "Low cloud is 88%"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 31.4,
-          "wind_direction_deg": 250,
+          "score": 29.7,
+          "wind_direction_deg": 244,
           "wind_direction": "west-south-west",
-          "wind_kmh": 18.7,
-          "gust_kmh": 35.6,
+          "wind_kmh": 20.2,
+          "gust_kmh": 38.5,
           "rain_mm": 0.0,
-          "low_cloud_pct": 82,
-          "solar_wm2": 75,
+          "low_cloud_pct": 91,
+          "solar_wm2": 45,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 615,
@@ -1724,31 +1590,31 @@
             "asl_ft": 2641
           },
           "cloud_base": {
-            "agl_m": 175,
-            "agl_ft": 574,
-            "asl_m": 365,
-            "asl_ft": 1198
+            "agl_m": 150,
+            "agl_ft": 492,
+            "asl_m": 340,
+            "asl_ft": 1115
           },
           "usable_thermal_depth": {
-            "m": 175,
-            "ft": 574
+            "m": 150,
+            "ft": 492
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
             "Hambledon Hill is included in forecasts, but the current PDF wind sector could not be reliably parsed automatically. It cannot receive an automatic GO until the official sector is entered.",
-            "Forecast gusts reach 36 km/h",
-            "Low cloud is 82%"
+            "Forecast gusts reach 38 km/h",
+            "Low cloud is 91%"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 28.1,
-          "wind_direction_deg": 248,
+          "score": 27.9,
+          "wind_direction_deg": 240,
           "wind_direction": "west-south-west",
-          "wind_kmh": 11.9,
-          "gust_kmh": 23.8,
+          "wind_kmh": 11.5,
+          "gust_kmh": 23.0,
           "rain_mm": 0.0,
           "low_cloud_pct": 100,
           "solar_wm2": 0,
@@ -1760,14 +1626,14 @@
             "asl_ft": 3806
           },
           "cloud_base": {
-            "agl_m": 200,
-            "agl_ft": 656,
-            "asl_m": 390,
-            "asl_ft": 1280
+            "agl_m": 163,
+            "agl_ft": 535,
+            "asl_m": 353,
+            "asl_ft": 1158
           },
           "usable_thermal_depth": {
-            "m": 200,
-            "ft": 656
+            "m": 163,
+            "ft": 535
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
@@ -1796,21 +1662,21 @@
       "id": "bell-hill",
       "name": "Bell Hill",
       "verdict": "NO GO",
-      "score": 29.7,
-      "best_period": "11:00",
+      "score": 28.0,
+      "best_period": "18:00",
       "verified_for_automatic_go": false,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 29.7,
-          "wind_direction_deg": 242,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 21.6,
-          "gust_kmh": 41.0,
+          "score": 14.7,
+          "wind_direction_deg": 236,
+          "wind_direction": "south-west",
+          "wind_kmh": 24.1,
+          "gust_kmh": 45.4,
           "rain_mm": 0.0,
-          "low_cloud_pct": 100,
-          "solar_wm2": 43,
+          "low_cloud_pct": 88,
+          "solar_wm2": 60,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 545,
@@ -1819,34 +1685,34 @@
             "asl_ft": 2608
           },
           "cloud_base": {
-            "agl_m": 312,
-            "agl_ft": 1024,
-            "asl_m": 562,
-            "asl_ft": 1844
+            "agl_m": 275,
+            "agl_ft": 902,
+            "asl_m": 525,
+            "asl_ft": 1722
           },
           "usable_thermal_depth": {
-            "m": 312,
-            "ft": 1024
+            "m": 275,
+            "ft": 902
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
             "Bell Hill is included in forecasts, but the current PDF wind sector could not be reliably parsed automatically. It cannot receive an automatic GO until the official sector is entered.",
-            "Forecast gusts reach 41 km/h",
-            "Low cloud is 100%"
+            "Forecast gusts reach 45 km/h",
+            "Low cloud is 88%"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 17.9,
-          "wind_direction_deg": 246,
+          "score": 16.0,
+          "wind_direction_deg": 240,
           "wind_direction": "west-south-west",
-          "wind_kmh": 22.3,
-          "gust_kmh": 41.8,
+          "wind_kmh": 22.7,
+          "gust_kmh": 42.8,
           "rain_mm": 0.0,
-          "low_cloud_pct": 88,
-          "solar_wm2": 92,
+          "low_cloud_pct": 91,
+          "solar_wm2": 58,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 630,
@@ -1855,33 +1721,34 @@
             "asl_ft": 2887
           },
           "cloud_base": {
-            "agl_m": 150,
-            "agl_ft": 492,
-            "asl_m": 400,
-            "asl_ft": 1312
+            "agl_m": 125,
+            "agl_ft": 410,
+            "asl_m": 375,
+            "asl_ft": 1230
           },
           "usable_thermal_depth": {
-            "m": 150,
-            "ft": 492
+            "m": 125,
+            "ft": 410
           },
           "thermal_strength": "very weak",
-          "thermals_reach_launch": true,
+          "thermals_reach_launch": false,
           "reasons": [
             "Bell Hill is included in forecasts, but the current PDF wind sector could not be reliably parsed automatically. It cannot receive an automatic GO until the official sector is entered.",
-            "Forecast gusts reach 42 km/h",
-            "Low cloud is 88%"
+            "Forecast gusts reach 43 km/h",
+            "Low cloud is 91%",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 29.1,
-          "wind_direction_deg": 242,
-          "wind_direction": "west-south-west",
-          "wind_kmh": 15.1,
-          "gust_kmh": 29.2,
+          "score": 28.0,
+          "wind_direction_deg": 232,
+          "wind_direction": "south-west",
+          "wind_kmh": 15.8,
+          "gust_kmh": 30.6,
           "rain_mm": 0.0,
-          "low_cloud_pct": 90,
+          "low_cloud_pct": 98,
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
@@ -1891,20 +1758,21 @@
             "asl_ft": 3888
           },
           "cloud_base": {
-            "agl_m": 200,
-            "agl_ft": 656,
-            "asl_m": 450,
-            "asl_ft": 1476
+            "agl_m": 137,
+            "agl_ft": 449,
+            "asl_m": 387,
+            "asl_ft": 1270
           },
           "usable_thermal_depth": {
-            "m": 200,
-            "ft": 656
+            "m": 137,
+            "ft": 449
           },
           "thermal_strength": "very weak",
-          "thermals_reach_launch": true,
+          "thermals_reach_launch": false,
           "reasons": [
             "Bell Hill is included in forecasts, but the current PDF wind sector could not be reliably parsed automatically. It cannot receive an automatic GO until the official sector is entered.",
-            "Low cloud is 90%"
+            "Low cloud is 98%",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
         }
       },
@@ -1927,21 +1795,21 @@
       "id": "uffington-white-horse",
       "name": "Uffington White Horse",
       "verdict": "NO GO",
-      "score": 23.3,
+      "score": 23.7,
       "best_period": "11:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 23.3,
-          "wind_direction_deg": 238,
-          "wind_direction": "west-south-west",
+          "score": 23.7,
+          "wind_direction_deg": 232,
+          "wind_direction": "south-west",
           "wind_kmh": 22.7,
-          "gust_kmh": 41.0,
+          "gust_kmh": 40.7,
           "rain_mm": 0.0,
           "low_cloud_pct": 100,
-          "solar_wm2": 50,
+          "solar_wm2": 67,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 550,
@@ -1950,10 +1818,10 @@
             "asl_ft": 2625
           },
           "cloud_base": {
-            "agl_m": 575,
-            "agl_ft": 1886,
-            "asl_m": 825,
-            "asl_ft": 2707
+            "agl_m": 600,
+            "agl_ft": 1969,
+            "asl_m": 850,
+            "asl_ft": 2789
           },
           "usable_thermal_depth": {
             "m": 550,
@@ -1962,7 +1830,7 @@
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 77\u00b0 outside the configured site sector",
+            "Wind is 83\u00b0 outside the configured site sector",
             "Forecast gusts reach 41 km/h",
             "Low cloud is 100%"
           ]
@@ -1970,14 +1838,14 @@
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 22.1,
-          "wind_direction_deg": 244,
+          "score": 20.6,
+          "wind_direction_deg": 238,
           "wind_direction": "west-south-west",
-          "wind_kmh": 22.7,
-          "gust_kmh": 41.0,
+          "wind_kmh": 23.8,
+          "gust_kmh": 42.8,
           "rain_mm": 0.0,
-          "low_cloud_pct": 92,
-          "solar_wm2": 36,
+          "low_cloud_pct": 89,
+          "solar_wm2": 38,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 855,
@@ -1986,33 +1854,33 @@
             "asl_ft": 3625
           },
           "cloud_base": {
-            "agl_m": 250,
-            "agl_ft": 820,
-            "asl_m": 500,
-            "asl_ft": 1640
+            "agl_m": 262,
+            "agl_ft": 860,
+            "asl_m": 512,
+            "asl_ft": 1680
           },
           "usable_thermal_depth": {
-            "m": 250,
-            "ft": 820
+            "m": 262,
+            "ft": 860
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 71\u00b0 outside the configured site sector",
-            "Forecast gusts reach 41 km/h",
-            "Low cloud is 92%"
+            "Wind is 77\u00b0 outside the configured site sector",
+            "Forecast gusts reach 43 km/h",
+            "Low cloud is 89%"
           ]
         },
         "18:00": {
           "hour_local": 18,
           "verdict": "NO GO",
-          "score": 17.1,
-          "wind_direction_deg": 252,
+          "score": 18.7,
+          "wind_direction_deg": 250,
           "wind_direction": "west-south-west",
-          "wind_kmh": 24.8,
-          "gust_kmh": 46.1,
+          "wind_kmh": 24.1,
+          "gust_kmh": 44.3,
           "rain_mm": 0.0,
-          "low_cloud_pct": 98,
+          "low_cloud_pct": 95,
           "solar_wm2": 0,
           "cape_jkg": 0,
           "boundary_layer": {
@@ -2022,21 +1890,21 @@
             "asl_ft": 4249
           },
           "cloud_base": {
-            "agl_m": 275,
-            "agl_ft": 902,
-            "asl_m": 525,
-            "asl_ft": 1722
+            "agl_m": 288,
+            "agl_ft": 945,
+            "asl_m": 538,
+            "asl_ft": 1765
           },
           "usable_thermal_depth": {
-            "m": 275,
-            "ft": 902
+            "m": 288,
+            "ft": 945
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 63\u00b0 outside the configured site sector",
-            "Forecast gusts reach 46 km/h",
-            "Low cloud is 98%"
+            "Wind is 65\u00b0 outside the configured site sector",
+            "Forecast gusts reach 44 km/h",
+            "Low cloud is 95%"
           ]
         }
       },
@@ -2065,24 +1933,162 @@
       }
     },
     {
+      "id": "butser-west",
+      "name": "Butser West",
+      "verdict": "NO GO",
+      "score": 21.6,
+      "best_period": "11:00",
+      "verified_for_automatic_go": false,
+      "outlooks": {
+        "11:00": {
+          "hour_local": 11,
+          "verdict": "NO GO",
+          "score": 21.6,
+          "wind_direction_deg": 228,
+          "wind_direction": "south-west",
+          "wind_kmh": 22.3,
+          "gust_kmh": 42.5,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 14,
+          "solar_wm2": 88,
+          "cape_jkg": 0,
+          "boundary_layer": {
+            "agl_m": 580,
+            "agl_ft": 1903,
+            "asl_m": 851,
+            "asl_ft": 2792
+          },
+          "cloud_base": {
+            "agl_m": 150,
+            "agl_ft": 492,
+            "asl_m": 421,
+            "asl_ft": 1381
+          },
+          "usable_thermal_depth": {
+            "m": 150,
+            "ft": 492
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": true,
+          "reasons": [
+            "Wind sector is not verified",
+            "Forecast gusts reach 42 km/h"
+          ]
+        },
+        "14:00": {
+          "hour_local": 14,
+          "verdict": "NO GO",
+          "score": 13.6,
+          "wind_direction_deg": 240,
+          "wind_direction": "west-south-west",
+          "wind_kmh": 23.0,
+          "gust_kmh": 44.3,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 100,
+          "solar_wm2": 28,
+          "cape_jkg": 0,
+          "boundary_layer": {
+            "agl_m": 635,
+            "agl_ft": 2083,
+            "asl_m": 906,
+            "asl_ft": 2972
+          },
+          "cloud_base": {
+            "agl_m": 75,
+            "agl_ft": 246,
+            "asl_m": 346,
+            "asl_ft": 1135
+          },
+          "usable_thermal_depth": {
+            "m": 75,
+            "ft": 246
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": false,
+          "reasons": [
+            "Wind sector is not verified",
+            "Forecast gusts reach 44 km/h",
+            "Low cloud is 100%",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
+          ]
+        },
+        "18:00": {
+          "hour_local": 18,
+          "verdict": "NO GO",
+          "score": 13.9,
+          "wind_direction_deg": 248,
+          "wind_direction": "west-south-west",
+          "wind_kmh": 22.7,
+          "gust_kmh": 43.6,
+          "rain_mm": 0.0,
+          "low_cloud_pct": 94,
+          "solar_wm2": 0,
+          "cape_jkg": 0,
+          "boundary_layer": {
+            "agl_m": 700,
+            "agl_ft": 2297,
+            "asl_m": 971,
+            "asl_ft": 3186
+          },
+          "cloud_base": {
+            "agl_m": 25,
+            "agl_ft": 82,
+            "asl_m": 296,
+            "asl_ft": 971
+          },
+          "usable_thermal_depth": {
+            "m": 25,
+            "ft": 82
+          },
+          "thermal_strength": "very weak",
+          "thermals_reach_launch": false,
+          "reasons": [
+            "Wind sector is not verified",
+            "Forecast gusts reach 44 km/h",
+            "Low cloud is 94%",
+            "Forecast mixing depth is unlikely to produce useful thermals above launch"
+          ]
+        }
+      },
+      "site": {
+        "elevation": {
+          "m": 271,
+          "ft": 889
+        },
+        "wind_sectors": [
+          [
+            225,
+            295
+          ]
+        ],
+        "club": "Sky Surfing Club",
+        "access": "Check the current club site guide and status before travel.",
+        "pilot_level": "Follow current club rules",
+        "guide_url": "https://skysurfingclub.co.uk/site_guide/"
+      },
+      "distance_from_portchester": {
+        "km_straight_line": 17.7
+      }
+    },
+    {
       "id": "bo-peep",
       "name": "Bo Peep",
       "verdict": "NO GO",
-      "score": 21.2,
+      "score": 17.6,
       "best_period": "11:00",
       "verified_for_automatic_go": true,
       "outlooks": {
         "11:00": {
           "hour_local": 11,
           "verdict": "NO GO",
-          "score": 21.2,
-          "wind_direction_deg": 242,
+          "score": 17.6,
+          "wind_direction_deg": 238,
           "wind_direction": "west-south-west",
-          "wind_kmh": 29.9,
-          "gust_kmh": 53.3,
+          "wind_kmh": 29.5,
+          "gust_kmh": 52.9,
           "rain_mm": 0.0,
-          "low_cloud_pct": 34,
-          "solar_wm2": 88,
+          "low_cloud_pct": 84,
+          "solar_wm2": 93,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 710,
@@ -2091,33 +2097,34 @@
             "asl_ft": 2953
           },
           "cloud_base": {
-            "agl_m": 225,
-            "agl_ft": 738,
-            "asl_m": 415,
-            "asl_ft": 1362
+            "agl_m": 163,
+            "agl_ft": 535,
+            "asl_m": 353,
+            "asl_ft": 1158
           },
           "usable_thermal_depth": {
-            "m": 225,
-            "ft": 738
+            "m": 163,
+            "ft": 535
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 133\u00b0 outside the configured site sector",
-            "Forecast gusts reach 53 km/h"
+            "Wind is 137\u00b0 outside the configured site sector",
+            "Forecast gusts reach 53 km/h",
+            "Low cloud is 84%"
           ]
         },
         "14:00": {
           "hour_local": 14,
           "verdict": "NO GO",
-          "score": 16.5,
-          "wind_direction_deg": 246,
+          "score": 15.7,
+          "wind_direction_deg": 240,
           "wind_direction": "west-south-west",
-          "wind_kmh": 28.1,
-          "gust_kmh": 50.4,
+          "wind_kmh": 31.3,
+          "gust_kmh": 56.5,
           "rain_mm": 0.0,
-          "low_cloud_pct": 89,
-          "solar_wm2": 53,
+          "low_cloud_pct": 93,
+          "solar_wm2": 41,
           "cape_jkg": 0,
           "boundary_layer": {
             "agl_m": 655,
@@ -2126,21 +2133,21 @@
             "asl_ft": 2772
           },
           "cloud_base": {
-            "agl_m": 225,
-            "agl_ft": 738,
-            "asl_m": 415,
-            "asl_ft": 1362
+            "agl_m": 188,
+            "agl_ft": 617,
+            "asl_m": 378,
+            "asl_ft": 1240
           },
           "usable_thermal_depth": {
-            "m": 225,
-            "ft": 738
+            "m": 188,
+            "ft": 617
           },
           "thermal_strength": "very weak",
           "thermals_reach_launch": true,
           "reasons": [
-            "Wind is 129\u00b0 outside the configured site sector",
-            "Forecast gusts reach 50 km/h",
-            "Low cloud is 89%"
+            "Wind is 135\u00b0 outside the configured site sector",
+            "Forecast gusts reach 56 km/h",
+            "Low cloud is 93%"
           ]
         },
         "18:00": {
@@ -2149,8 +2156,8 @@
           "score": 13.0,
           "wind_direction_deg": 254,
           "wind_direction": "west-south-west",
-          "wind_kmh": 26.6,
-          "gust_kmh": 47.5,
+          "wind_kmh": 29.9,
+          "gust_kmh": 53.6,
           "rain_mm": 0.0,
           "low_cloud_pct": 100,
           "solar_wm2": 0,
@@ -2175,7 +2182,7 @@
           "thermals_reach_launch": false,
           "reasons": [
             "Wind is 121\u00b0 outside the configured site sector",
-            "Forecast gusts reach 48 km/h",
+            "Forecast gusts reach 54 km/h",
             "Low cloud is 100%",
             "Forecast mixing depth is unlikely to produce useful thermals above launch"
           ]
